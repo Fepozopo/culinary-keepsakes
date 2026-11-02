@@ -64,7 +64,7 @@ func TestExtractTitleWithWhitespace(t *testing.T) {
 	}
 }
 
-// TestGenerateContentIndexesBuildsMetadataDrivenListings verifies generated pages use date, title, image, author, and category metadata.
+// TestGenerateContentIndexesBuildsMetadataDrivenListings verifies generated pages use recipe metadata, including per-author recipe counts and singular/plural labels.
 func TestGenerateContentIndexesBuildsMetadataDrivenListings(t *testing.T) {
 	rootDir := t.TempDir()
 	contentDir := filepath.Join(rootDir, "content")
@@ -103,6 +103,17 @@ categories: [Dessert, Vegetarian]
 
 ![Zucchini Bread](/images/zucchini.webp)
 `)
+	writeWebsiteTestFile(t, filepath.Join(contentDir, "recipes", "banana", "zed", "index.md"), `---
+title: Banana Bread
+author: Zed Example
+date_added: 2025-01-01
+image: apple.webp
+---
+
+# Banana Bread
+
+![Banana Bread](/images/apple.webp)
+`)
 
 	if err := GenerateContentIndexes(contentDir); err != nil {
 		t.Fatalf("GenerateContentIndexes returned an error: %v", err)
@@ -124,6 +135,11 @@ categories: [Dessert, Vegetarian]
 	authors := readWebsiteTestFile(t, filepath.Join(contentDir, "authors", "index.md"))
 	if strings.Index(authors, "Alice Example") > strings.Index(authors, "Zed Example") {
 		t.Error("authors are not ordered alphabetically")
+	}
+	for _, expected := range []string{"Alice Example (1 recipe)</div>", "Zed Example (2 recipes)</div>"} {
+		if !strings.Contains(authors, expected) {
+			t.Errorf("expected authors page to contain %q, got:\n%s", expected, authors)
+		}
 	}
 
 	zedAuthorPage := readWebsiteTestFile(t, filepath.Join(contentDir, "authors", "zed-example", "index.md"))

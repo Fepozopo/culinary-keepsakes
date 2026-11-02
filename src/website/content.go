@@ -113,7 +113,7 @@ func GenerateContentIndexes(contentDirPath string) error {
 	}
 
 	authorsPage, err := renderContentTemplate(authorsTemplate, map[string]string{
-		"{{ Authors }}": renderAuthorCards(authors),
+		"{{ Authors }}": renderAuthorCards(authors, recipesByAuthor),
 	})
 	if err != nil {
 		return fmt.Errorf("failed to render authors page: %w", err)
@@ -517,11 +517,16 @@ func renderRecipeCatalogCards(recipes []Recipe) string {
 	return strings.TrimSuffix(cards.String(), "\n")
 }
 
-// renderAuthorCards returns alphabetically ordered author links for the authors directory.
-func renderAuthorCards(authors []string) string {
+// renderAuthorCards returns links in the supplied author order with counts from recipesByAuthor for the authors directory.
+func renderAuthorCards(authors []string, recipesByAuthor map[string][]Recipe) string {
 	var cards strings.Builder
 	for _, author := range authors {
-		fmt.Fprintf(&cards, "  <div class=\"col col-4\"><a class=\"card card-link\" href=\"/authors/%s/\"><div class=\"card-body\">%s</div></a></div>\n", normalizeSlug(author), html.EscapeString(author))
+		recipeCount := len(recipesByAuthor[author])
+		label := "recipes"
+		if recipeCount == 1 {
+			label = "recipe"
+		}
+		fmt.Fprintf(&cards, "  <div class=\"col col-4\"><a class=\"card card-link\" href=\"/authors/%s/\"><div class=\"card-body\">%s (%d %s)</div></a></div>\n", normalizeSlug(author), html.EscapeString(author), recipeCount, label)
 	}
 	return strings.TrimSuffix(cards.String(), "\n")
 }
