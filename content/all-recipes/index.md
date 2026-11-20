@@ -69,6 +69,15 @@
     </a>
   </div>
   <div class="col col-4">
+    <a class="card card-link" href="/recipes/rum-and-coke/carlos-llanso/">
+      <img src="/images/rum-and-coke-card.webp" alt="Carlos’ Preferred Rum and Coke" loading="lazy" decoding="async">
+      <div class="card-body">
+        <div style="font-weight:bold;">Carlos’ Preferred Rum and Coke</div>
+        <div class="author">Carlos Llanso</div>
+      </div>
+    </a>
+  </div>
+  <div class="col col-4">
     <a class="card card-link" href="/recipes/chicken-enchilada/melissa-navin/">
       <img src="/images/chicken-enchilada-card.webp" alt="Chicken Enchilada" loading="lazy" decoding="async">
       <div class="card-body">
