@@ -5,7 +5,7 @@
 </div>
 
 <div class="row" style="margin-top:2em; gap:1rem;">
-  <div class="col col-4"><a class="card card-link" href="/categories/baked-good/"><div class="card-body">Baked Good (11 recipes)</div></a></div>
+  <div class="col col-4"><a class="card card-link" href="/categories/baked-good/"><div class="card-body">Baked Good (12 recipes)</div></a></div>
   <div class="col col-4"><a class="card card-link" href="/categories/cocktail/"><div class="card-body">Cocktail (15 recipes)</div></a></div>
   <div class="col col-4"><a class="card card-link" href="/categories/coffee/"><div class="card-body">Coffee (5 recipes)</div></a></div>
   <div class="col col-4"><a class="card card-link" href="/categories/condiment/"><div class="card-body">Condiment (1 recipe)</div></a></div>

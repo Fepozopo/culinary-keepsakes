@@ -33,6 +33,15 @@
     </a>
   </div>
   <div class="col col-4">
+    <a class="card card-link" href="/recipes/banana-bread/aunt-lou/">
+      <img src="/images/banana-bread/aunt-lou/card.webp" alt="Banana Date Bread" loading="lazy" decoding="async">
+      <div class="card-body">
+        <div style="font-weight:bold;">Banana Date Bread</div>
+        <div class="author">Aunt Lou</div>
+      </div>
+    </a>
+  </div>
+  <div class="col col-4">
     <a class="card card-link" href="/recipes/banana-bread/jean-navin/">
       <img src="/images/banana-bread/jean-navin/card.webp" alt="Basic Banana Bread" loading="lazy" decoding="async">
       <div class="card-body">
