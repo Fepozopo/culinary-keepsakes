@@ -1,6 +1,6 @@
 #!/bin/bash
 # Converts recipe hero and step photos with ImageMagick, backs up their originals,
-# and builds the static site. Run from the repository root.
+# prunes empty intake subfolders, and builds the static site. Run from the repository root.
 set -o pipefail
 
 SOURCE_DIR="new_images"
@@ -49,6 +49,9 @@ if [[ -d "$SOURCE_DIR" ]]; then
     echo "Image processing failed; unprocessed originals remain in $SOURCE_DIR." >&2
     exit 1
   fi
+
+  # Visit children first so their parents can be removed once empty, but keep the intake root.
+  find "$SOURCE_DIR" -depth -mindepth 1 -type d -empty -delete || exit 1
 fi
 
 echo "Image processing complete."
