@@ -1,12 +1,12 @@
 ---
-title: Banana Bread
+title: Protein Banana Bread
 author: Pernilla Stryker
 date_added: 2025-04-07
 image: banana-bread/pernilla-stryker/hero.webp
 categories: [Baked Good]
 ---
 
-# Banana Bread
+# Protein Banana Bread
 
 #### [Pernilla Stryker](/authors/pernilla-stryker/)
 

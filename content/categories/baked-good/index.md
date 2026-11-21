@@ -6,11 +6,6 @@
     <div style="margin-top: 0.5em; font-weight: bold;">Apple Juice Spice Cake</div>
     <div class="author">Natalie Koive (Dillon)</div>
   </a>
-  <a href="/recipes/banana-bread/pernilla-stryker/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/banana-bread/pernilla-stryker/card.webp" alt="Banana Bread" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
-    <div style="margin-top: 0.5em; font-weight: bold;">Banana Bread</div>
-    <div class="author">Pernilla Stryker</div>
-  </a>
   <a href="/recipes/banana-bread/aunt-lou/" style="text-align: center; text-decoration: none; color: inherit;">
     <img src="/images/banana-bread/aunt-lou/card.webp" alt="Banana Date Bread" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
     <div style="margin-top: 0.5em; font-weight: bold;">Banana Date Bread</div>
@@ -45,6 +40,11 @@
     <img src="/images/pistachio-bread/renee-duprey/card.webp" alt="Pistachio Bread" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
     <div style="margin-top: 0.5em; font-weight: bold;">Pistachio Bread</div>
     <div class="author">Renee DuPrey</div>
+  </a>
+  <a href="/recipes/banana-bread/pernilla-stryker/" style="text-align: center; text-decoration: none; color: inherit;">
+    <img src="/images/banana-bread/pernilla-stryker/card.webp" alt="Protein Banana Bread" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
+    <div style="margin-top: 0.5em; font-weight: bold;">Protein Banana Bread</div>
+    <div class="author">Pernilla Stryker</div>
   </a>
   <a href="/recipes/pumpkin-bread/jean-navin/" style="text-align: center; text-decoration: none; color: inherit;">
     <img src="/images/pumpkin-bread/jean-navin/card.webp" alt="Pumpkin Bread" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
