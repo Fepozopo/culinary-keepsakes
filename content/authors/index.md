@@ -8,7 +8,7 @@
   <div class="col col-4"><a class="card card-link" href="/authors/aaron-franklin/"><div class="card-body">Aaron Franklin (1 recipe)</div></a></div>
   <div class="col col-4"><a class="card card-link" href="/authors/carlos-llanso/"><div class="card-body">Carlos Llanso (1 recipe)</div></a></div>
   <div class="col col-4"><a class="card card-link" href="/authors/grandma-navin/"><div class="card-body">Grandma Navin (1 recipe)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/authors/jean-navin/"><div class="card-body">Jean Navin (2 recipes)</div></a></div>
+  <div class="col col-4"><a class="card card-link" href="/authors/jean-navin/"><div class="card-body">Jean Navin (5 recipes)</div></a></div>
   <div class="col col-4"><a class="card card-link" href="/authors/melissa-navin/"><div class="card-body">Melissa Navin (1 recipe)</div></a></div>
   <div class="col col-4"><a class="card card-link" href="/authors/natalie-koive-dillon/"><div class="card-body">Natalie Koive (Dillon) (3 recipes)</div></a></div>
   <div class="col col-4"><a class="card card-link" href="/authors/peets-coffee/"><div class="card-body">Peet&#39;s Coffee (4 recipes)</div></a></div>
