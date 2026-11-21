@@ -2,7 +2,7 @@
 title: Sauerkraut
 author: Sassenach Spirits
 date_added: 2026-07-19
-image: sauerkraut.webp
+image: sauerkraut/sassenach-spirits/hero.webp
 categories: [Cocktail]
 ---
 
@@ -10,7 +10,7 @@ categories: [Cocktail]
 
 #### [Sassenach Spirits](/authors/sassenach-spirits/)
 
-![Sauerkraut](/images/sauerkraut.webp)
+![Sauerkraut](/images/sauerkraut/sassenach-spirits/hero.webp)
 
 ### Ingredients
 

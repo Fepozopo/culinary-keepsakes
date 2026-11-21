@@ -2,7 +2,7 @@
 title: Bear Necessities
 author: Sassenach Spirits
 date_added: 2026-07-18
-image: bear-necessities.webp
+image: bear-necessities/sassenach-spirits/hero.webp
 categories: [Cocktail]
 ---
 
@@ -10,7 +10,7 @@ categories: [Cocktail]
 
 #### [Sassenach Spirits](/authors/sassenach-spirits/)
 
-![Bear Necessities](/images/bear-necessities.webp)
+![Bear Necessities](/images/bear-necessities/sassenach-spirits/hero.webp)
 
 ### Description
 

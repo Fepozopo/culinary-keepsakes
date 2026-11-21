@@ -2,7 +2,7 @@
 title: Banana Bread
 author: Pernilla Stryker
 date_added: 2025-04-07
-image: banana-bread.webp
+image: banana-bread/pernilla-stryker/hero.webp
 categories: [Baked Good]
 ---
 
@@ -10,7 +10,7 @@ categories: [Baked Good]
 
 #### [Pernilla Stryker](/authors/pernilla-stryker/)
 
-![Banana Bread](/images/banana-bread.webp)
+![Banana Bread](/images/banana-bread/pernilla-stryker/hero.webp)
 
 ### Description
 

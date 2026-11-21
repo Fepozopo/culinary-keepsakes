@@ -2,7 +2,7 @@
 title: Jamie Fraser Vesper
 author: Sassenach Spirits
 date_added: 2026-07-19
-image: jamie-fraser-vesper.webp
+image: jamie-fraser-vesper/sassenach-spirits/hero.webp
 categories: [Cocktail]
 ---
 
@@ -10,7 +10,7 @@ categories: [Cocktail]
 
 #### [Sassenach Spirits](/authors/sassenach-spirits/)
 
-![Jamie Fraser Vesper](/images/jamie-fraser-vesper.webp)
+![Jamie Fraser Vesper](/images/jamie-fraser-vesper/sassenach-spirits/hero.webp)
 
 ### Ingredients
 

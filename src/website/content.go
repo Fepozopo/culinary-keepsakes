@@ -21,14 +21,13 @@ const (
 	categoryTemplateFile   = "category.md"
 )
 
-// Recipe is the validated metadata, categories, optimized image filenames, and public URL for one recipe source file.
+// Recipe is the validated listing metadata, card image path relative to static/images, and public URL for one recipe.
 type Recipe struct {
 	Title      string
 	Author     string
 	AuthorSlug string
 	Categories []string
 	DateAdded  time.Time
-	Image      string
 	CardImage  string
 	URL        string
 }
@@ -200,7 +199,8 @@ func readRecipes(contentDirPath string) ([]Recipe, error) {
 	return recipes, nil
 }
 
-// parseRecipe reads one recipe file and validates metadata, including optional categories, required for generated recipe listings.
+// parseRecipe validates metadata and the hero/card pair for recipePath, then returns the data used in listings.
+// The recipe's directory relative to recipeDirPath determines its URL and its asset paths under staticImagesDirPath.
 func parseRecipe(recipePath, recipeDirPath, staticImagesDirPath string) (Recipe, error) {
 	markdown, err := os.ReadFile(recipePath)
 	if err != nil {
@@ -233,18 +233,21 @@ func parseRecipe(recipePath, recipeDirPath, staticImagesDirPath string) (Recipe,
 		return Recipe{}, fmt.Errorf("recipe %q: %w", recipePath, err)
 	}
 
-	if filepath.Base(image) != image || image == "." {
-		return Recipe{}, fmt.Errorf("recipe %q: image must be a filename in static/images", recipePath)
+	relativeRecipeDir, err := filepath.Rel(recipeDirPath, filepath.Dir(recipePath))
+	if err != nil {
+		return Recipe{}, fmt.Errorf("recipe %q: failed to determine URL and image paths: %w", recipePath, err)
 	}
-	if strings.ToLower(filepath.Ext(image)) != ".webp" {
-		return Recipe{}, fmt.Errorf("recipe %q: image must reference the WebP recipe-page version", recipePath)
+	heroImage := filepath.Join(relativeRecipeDir, "hero.webp")
+	// Require the recipe's own hero path so metadata cannot select another recipe's assets or escape the image root.
+	if image != filepath.ToSlash(heroImage) {
+		return Recipe{}, fmt.Errorf("recipe %q: image must be %q, got %q", recipePath, filepath.ToSlash(heroImage), image)
 	}
-	if _, err := os.Stat(filepath.Join(staticImagesDirPath, image)); err != nil {
+	if _, err := os.Stat(filepath.Join(staticImagesDirPath, heroImage)); err != nil {
 		return Recipe{}, fmt.Errorf("recipe %q: recipe-page image %q is unavailable: %w", recipePath, image, err)
 	}
-	cardImage := cardImageFilename(image)
+	cardImage := filepath.Join(relativeRecipeDir, "card.webp")
 	if _, err := os.Stat(filepath.Join(staticImagesDirPath, cardImage)); err != nil {
-		return Recipe{}, fmt.Errorf("recipe %q: card thumbnail %q is unavailable: %w", recipePath, cardImage, err)
+		return Recipe{}, fmt.Errorf("recipe %q: card thumbnail %q is unavailable: %w", recipePath, filepath.ToSlash(cardImage), err)
 	}
 	if !strings.Contains(body, "/images/"+image) {
 		return Recipe{}, fmt.Errorf("recipe %q: listing image %q must also appear in the recipe body", recipePath, image)
@@ -263,10 +266,6 @@ func parseRecipe(recipePath, recipeDirPath, staticImagesDirPath string) (Recipe,
 		return Recipe{}, fmt.Errorf("recipe %q: invalid date_added %q; use YYYY-MM-DD", recipePath, dateAdded)
 	}
 
-	relativeRecipeDir, err := filepath.Rel(recipeDirPath, filepath.Dir(recipePath))
-	if err != nil {
-		return Recipe{}, fmt.Errorf("recipe %q: failed to determine URL: %w", recipePath, err)
-	}
 	authorSlug := normalizeSlug(author)
 	if authorSlug == "" {
 		return Recipe{}, fmt.Errorf("recipe %q: author %q cannot be converted to a URL slug", recipePath, author)
@@ -278,15 +277,9 @@ func parseRecipe(recipePath, recipeDirPath, staticImagesDirPath string) (Recipe,
 		AuthorSlug: authorSlug,
 		Categories: categories,
 		DateAdded:  parsedDate,
-		Image:      image,
-		CardImage:  cardImage,
+		CardImage:  filepath.ToSlash(cardImage),
 		URL:        "/recipes/" + filepath.ToSlash(relativeRecipeDir) + "/",
 	}, nil
-}
-
-// cardImageFilename returns the thumbnail filename generated beside a recipe's full WebP image.
-func cardImageFilename(image string) string {
-	return strings.TrimSuffix(image, filepath.Ext(image)) + "-card.webp"
 }
 
 // parseFrontMatter separates an optional YAML-style metadata block from a Markdown document body.

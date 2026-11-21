@@ -2,7 +2,7 @@
 title: Guiding Light
 author: Sassenach Spirits
 date_added: 2026-07-19
-image: guiding-light.webp
+image: guiding-light/sassenach-spirits/hero.webp
 categories: [Cocktail, Scottish]
 ---
 
@@ -10,7 +10,7 @@ categories: [Cocktail, Scottish]
 
 #### [Sassenach Spirits](/authors/sassenach-spirits/)
 
-![Guiding Light](/images/guiding-light.webp)
+![Guiding Light](/images/guiding-light/sassenach-spirits/hero.webp)
 
 ### Description
 

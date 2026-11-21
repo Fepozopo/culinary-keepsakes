@@ -2,7 +2,7 @@
 title: Carlos’ Preferred Rum and Coke
 author: Carlos Llanso
 date_added: 2026-11-19
-image: rum-and-coke.webp
+image: rum-and-coke/carlos-llanso/hero.webp
 categories: [Cocktail]
 ---
 
@@ -10,7 +10,7 @@ categories: [Cocktail]
 
 #### [Carlos Llanso](/authors/carlos-llanso/)
 
-![Carlos’ Preferred Rum and Coke](/images/rum-and-coke.webp)
+![Carlos’ Preferred Rum and Coke](/images/rum-and-coke/carlos-llanso/hero.webp)
 
 ### Ingredients
 

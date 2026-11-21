@@ -2,7 +2,7 @@
 title: Weak at the Bee’s Knees
 author: Sassenach Spirits
 date_added: 2026-07-18
-image: weak-at-the-bees-knees.webp
+image: weak-at-the-bees-knees/sassenach-spirits/hero.webp
 categories: [Cocktail]
 ---
 
@@ -10,7 +10,7 @@ categories: [Cocktail]
 
 #### [Sassenach Spirits](/authors/sassenach-spirits/)
 
-![Weak at the Bee’s Knees](/images/weak-at-the-bees-knees.webp)
+![Weak at the Bee’s Knees](/images/weak-at-the-bees-knees/sassenach-spirits/hero.webp)
 
 ### Description
 

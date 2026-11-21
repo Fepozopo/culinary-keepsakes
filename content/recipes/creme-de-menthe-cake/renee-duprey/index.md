@@ -2,7 +2,7 @@
 title: Creme de Menthe Cake
 author: Renee DuPrey
 date_added: 2026-01-09
-image: creme-de-menthe-cake.webp
+image: creme-de-menthe-cake/renee-duprey/hero.webp
 categories: [Baked Good, Dessert]
 ---
 
@@ -10,7 +10,7 @@ categories: [Baked Good, Dessert]
 
 #### [Renee DuPrey](/authors/renee-duprey/)
 
-![Creme de Menthe Cake](/images/creme-de-menthe-cake.webp)
+![Creme de Menthe Cake](/images/creme-de-menthe-cake/renee-duprey/hero.webp)
 
 ### Description
 

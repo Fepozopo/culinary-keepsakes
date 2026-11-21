@@ -2,7 +2,7 @@
 title: Harvest Apple Ginger
 author: Sassenach Spirits
 date_added: 2026-07-17
-image: harvest-apple-ginger.webp
+image: harvest-apple-ginger/sassenach-spirits/hero.webp
 categories: [Cocktail, Holiday]
 ---
 
@@ -10,7 +10,7 @@ categories: [Cocktail, Holiday]
 
 #### [Sassenach Spirits](/authors/sassenach-spirits/)
 
-![Harvest Apple Ginger](/images/harvest-apple-ginger.webp)
+![Harvest Apple Ginger](/images/harvest-apple-ginger/sassenach-spirits/hero.webp)
 
 ### Description
 

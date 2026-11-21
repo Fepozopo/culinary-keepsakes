@@ -2,7 +2,7 @@
 title: Whisky Roasted Peaches
 author: Sassenach Spirits
 date_added: 2026-08-01
-image: whisky-roasted-peaches.webp
+image: whisky-roasted-peaches/sassenach-spirits/hero.webp
 categories: [Dessert]
 ---
 
@@ -10,7 +10,7 @@ categories: [Dessert]
 
 #### [Sassenach Spirits](/authors/sassenach-spirits/)
 
-![Whisky Roasted Peaches](/images/whisky-roasted-peaches.webp)
+![Whisky Roasted Peaches](/images/whisky-roasted-peaches/sassenach-spirits/hero.webp)
 
 ### Ingredients
 
@@ -28,17 +28,17 @@ categories: [Dessert]
 
 2. Whisk the whisky, melted butter, maple syrup, and cinnamon together until smooth. Brush the mixture over the cut sides of the peaches.
 
-![Pouring Sassenach Whisky for the peach glaze](/images/whisky-roasted-peaches-01.webp)
-![Brushing the whisky mixture over the cut sides of the peaches](/images/whisky-roasted-peaches-02.webp)
+![Pouring Sassenach Whisky for the peach glaze](/images/whisky-roasted-peaches/sassenach-spirits/step-01.webp)
+![Brushing the whisky mixture over the cut sides of the peaches](/images/whisky-roasted-peaches/sassenach-spirits/step-02.webp)
 
 3. Flip the peaches cut-side down and brush the mixture over their backs. Drizzle any remaining mixture over the peaches, then bake for 10 minutes.
 
-![Brushing the whisky mixture over the backs of the peaches](/images/whisky-roasted-peaches-03.webp)
+![Brushing the whisky mixture over the backs of the peaches](/images/whisky-roasted-peaches/sassenach-spirits/step-03.webp)
 
 4. Flip the peaches cut-side up and bake for another 15–20 minutes, until soft and caramelized.
 
-![Roasted peaches in the pan with the whisky sauce](/images/whisky-roasted-peaches-04.webp)
+![Roasted peaches in the pan with the whisky sauce](/images/whisky-roasted-peaches/sassenach-spirits/step-04.webp)
 
 5. Serve each peach with a scoop of vanilla ice cream, a sprinkle of pecans, and a drizzle of the warm, buttery syrup from the pan.
 
-![Whisky roasted peaches served with vanilla ice cream and pecans](/images/whisky-roasted-peaches-05.webp)
+![Whisky roasted peaches served with vanilla ice cream and pecans](/images/whisky-roasted-peaches/sassenach-spirits/step-05.webp)

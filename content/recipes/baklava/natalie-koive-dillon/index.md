@@ -2,7 +2,7 @@
 title: Baklava
 author: Natalie Koive (Dillon)
 date_added: 2026-07-16
-image: baklava.webp
+image: baklava/natalie-koive-dillon/hero.webp
 categories: [Dessert, Holiday, Greek]
 ---
 
@@ -10,7 +10,7 @@ categories: [Dessert, Holiday, Greek]
 
 #### [Natalie Koive (Dillon)](/authors/natalie-koive-dillon/)
 
-![Baklava](/images/baklava.webp)
+![Baklava](/images/baklava/natalie-koive-dillon/hero.webp)
 
 ### Description
 

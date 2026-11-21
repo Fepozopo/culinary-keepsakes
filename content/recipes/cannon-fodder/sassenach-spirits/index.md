@@ -2,7 +2,7 @@
 title: Cannon Fodder
 author: Sassenach Spirits
 date_added: 2026-07-19
-image: cannon-fodder.webp
+image: cannon-fodder/sassenach-spirits/hero.webp
 categories: [Cocktail]
 ---
 
@@ -10,7 +10,7 @@ categories: [Cocktail]
 
 #### [Sassenach Spirits](/authors/sassenach-spirits/)
 
-![Cannon Fodder](/images/cannon-fodder.webp)
+![Cannon Fodder](/images/cannon-fodder/sassenach-spirits/hero.webp)
 
 ### Ingredients
 

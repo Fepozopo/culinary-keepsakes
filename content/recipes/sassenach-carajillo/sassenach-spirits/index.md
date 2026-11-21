@@ -2,7 +2,7 @@
 title: Sassenach Carajillo
 author: Sassenach Spirits
 date_added: 2026-07-19
-image: sassenach-carajillo.webp
+image: sassenach-carajillo/sassenach-spirits/hero.webp
 categories: [Cocktail, Coffee]
 ---
 
@@ -10,7 +10,7 @@ categories: [Cocktail, Coffee]
 
 #### [Sassenach Spirits](/authors/sassenach-spirits/)
 
-![Sassenach Carajillo](/images/sassenach-carajillo.webp)
+![Sassenach Carajillo](/images/sassenach-carajillo/sassenach-spirits/hero.webp)
 
 ### Ingredients
 

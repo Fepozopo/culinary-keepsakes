@@ -2,7 +2,7 @@
 title: Penicillin
 author: Sassenach Spirits
 date_added: 2026-07-17
-image: penicillin.webp
+image: penicillin/sassenach-spirits/hero.webp
 categories: [Cocktail, Scottish]
 ---
 
@@ -10,7 +10,7 @@ categories: [Cocktail, Scottish]
 
 #### [Sassenach Spirits](/authors/sassenach-spirits/)
 
-![Penicillin](/images/penicillin.webp)
+![Penicillin](/images/penicillin/sassenach-spirits/hero.webp)
 
 ### Description
 

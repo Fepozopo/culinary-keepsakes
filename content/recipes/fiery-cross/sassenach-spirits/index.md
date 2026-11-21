@@ -2,7 +2,7 @@
 title: Fiery Cross
 author: Sassenach Spirits
 date_added: 2026-07-19
-image: fiery-cross.webp
+image: fiery-cross/sassenach-spirits/hero.webp
 categories: [Cocktail]
 ---
 
@@ -10,7 +10,7 @@ categories: [Cocktail]
 
 #### [Sassenach Spirits](/authors/sassenach-spirits/)
 
-![Fiery Cross](/images/fiery-cross.webp)
+![Fiery Cross](/images/fiery-cross/sassenach-spirits/hero.webp)
 
 ### Ingredients
 

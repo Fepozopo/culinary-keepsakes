@@ -2,7 +2,7 @@
 title: Hidden History
 author: Sassenach Spirits
 date_added: 2026-07-19
-image: hidden-history.webp
+image: hidden-history/sassenach-spirits/hero.webp
 categories: [Cocktail]
 ---
 
@@ -10,7 +10,7 @@ categories: [Cocktail]
 
 #### [Sassenach Spirits](/authors/sassenach-spirits/)
 
-![Hidden History](/images/hidden-history.webp)
+![Hidden History](/images/hidden-history/sassenach-spirits/hero.webp)
 
 ### Ingredients
 

@@ -2,7 +2,7 @@
 title: Sherri's Famous Blueberry Buckle
 author: Sherri Hanke
 date_added: 2026-09-01
-image: blueberry-buckle.webp
+image: blueberry-buckle/sherri-hanke/hero.webp
 categories: [Baked Good, Dessert]
 ---
 
@@ -10,7 +10,7 @@ categories: [Baked Good, Dessert]
 
 #### [Sherri Hanke](/authors/sherri-hanke/)
 
-![Sherri's Famous Blueberry Buckle](/images/blueberry-buckle.webp)
+![Sherri's Famous Blueberry Buckle](/images/blueberry-buckle/sherri-hanke/hero.webp)
 
 ### Description
 

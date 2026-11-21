@@ -2,7 +2,7 @@
 title: Chicken Enchilada
 author: Melissa Navin
 date_added: 2025-04-07
-image: chicken-enchilada.webp
+image: chicken-enchilada/melissa-navin/hero.webp
 categories: [Main Dish, Mexican]
 ---
 
@@ -10,7 +10,7 @@ categories: [Main Dish, Mexican]
 
 #### [Melissa Navin](/authors/melissa-navin/)
 
-![Chicken Enchilada](/images/chicken-enchilada.webp)
+![Chicken Enchilada](/images/chicken-enchilada/melissa-navin/hero.webp)
 
 ### Description
 

@@ -2,7 +2,7 @@
 title: Black Tie
 author: Peet's Coffee
 date_added: 2025-05-05
-image: black-tie.webp
+image: black-tie/peets-coffee/hero.webp
 categories: [Non-Alcoholic Drink, Coffee]
 ---
 
@@ -10,7 +10,7 @@ categories: [Non-Alcoholic Drink, Coffee]
 
 #### [Peet's Coffee](/authors/peets-coffee/)
 
-![Black Tie](/images/black-tie.webp)
+![Black Tie](/images/black-tie/peets-coffee/hero.webp)
 
 ### Description
 

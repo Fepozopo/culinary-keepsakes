@@ -2,7 +2,7 @@
 title: Major Coffee Rub
 author: Peet's Coffee
 date_added: 2026-07-17
-image: major-coffee-rub.webp
+image: major-coffee-rub/peets-coffee/hero.webp
 categories: [Condiment, Coffee]
 ---
 
@@ -10,7 +10,7 @@ categories: [Condiment, Coffee]
 
 #### [Peet's Coffee](/authors/peets-coffee/)
 
-![Major Coffee Rub](/images/major-coffee-rub.webp)
+![Major Coffee Rub](/images/major-coffee-rub/peets-coffee/hero.webp)
 
 ### Description
 

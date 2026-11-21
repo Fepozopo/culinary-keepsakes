@@ -2,7 +2,7 @@
 title: Scotsman's Eggnog
 author: Sassenach Spirits
 date_added: 2026-07-17
-image: scotsmans-eggnog.webp
+image: scotsmans-eggnog/sassenach-spirits/hero.webp
 categories: [Cocktail, Holiday, Scottish]
 ---
 
@@ -10,7 +10,7 @@ categories: [Cocktail, Holiday, Scottish]
 
 #### [Sassenach Spirits](/authors/sassenach-spirits/)
 
-![Scotsman's Eggnog](/images/scotsmans-eggnog.webp)
+![Scotsman's Eggnog](/images/scotsmans-eggnog/sassenach-spirits/hero.webp)
 
 ### Description
 

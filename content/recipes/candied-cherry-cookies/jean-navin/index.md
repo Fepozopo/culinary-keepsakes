@@ -2,7 +2,7 @@
 title: Candied Cherry Cookies
 author: Jean Navin
 date_added: 2025-04-08
-image: candied-cherry-cookies.webp
+image: candied-cherry-cookies/jean-navin/hero.webp
 categories: [Baked Good, Dessert, Holiday]
 ---
 
@@ -10,7 +10,7 @@ categories: [Baked Good, Dessert, Holiday]
 
 #### [Jean Navin](/authors/jean-navin/)
 
-![Candied Cherry Cookies](/images/candied-cherry-cookies.webp)
+![Candied Cherry Cookies](/images/candied-cherry-cookies/jean-navin/hero.webp)
 
 ### Description
 

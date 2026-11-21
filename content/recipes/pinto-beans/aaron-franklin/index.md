@@ -2,7 +2,7 @@
 title: Pinto Beans
 author: Aaron Franklin
 date_added: 2025-04-09
-image: pinto-beans.webp
+image: pinto-beans/aaron-franklin/hero.webp
 categories: [Side Dish]
 ---
 
@@ -10,7 +10,7 @@ categories: [Side Dish]
 
 #### [Aaron Franklin](/authors/aaron-franklin/)
 
-![Pinto Beans](/images/pinto-beans.webp)
+![Pinto Beans](/images/pinto-beans/aaron-franklin/hero.webp)
 
 ### Description
 

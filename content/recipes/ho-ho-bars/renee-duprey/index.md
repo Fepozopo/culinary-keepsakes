@@ -2,7 +2,7 @@
 title: Ho Ho Bars
 author: Renee DuPrey
 date_added: 2026-01-09
-image: ho-ho-bars.webp
+image: ho-ho-bars/renee-duprey/hero.webp
 categories: [Baked Good, Dessert]
 ---
 
@@ -10,7 +10,7 @@ categories: [Baked Good, Dessert]
 
 #### [Renee DuPrey](/authors/renee-duprey/)
 
-![Ho Ho Bars](/images/ho-ho-bars.webp)
+![Ho Ho Bars](/images/ho-ho-bars/renee-duprey/hero.webp)
 
 ### Description
 

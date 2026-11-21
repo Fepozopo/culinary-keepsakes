@@ -2,7 +2,7 @@
 title: Coffee Ice Cream Sandwiches
 author: Peet's Coffee
 date_added: 2026-07-17
-image: coffee-ice-cream-sandwiches.webp
+image: coffee-ice-cream-sandwiches/peets-coffee/hero.webp
 categories: [Dessert, Coffee]
 ---
 
@@ -10,7 +10,7 @@ categories: [Dessert, Coffee]
 
 #### [Peet's Coffee](/authors/peets-coffee/)
 
-![Coffee Ice Cream Sandwiches](/images/coffee-ice-cream-sandwiches.webp)
+![Coffee Ice Cream Sandwiches](/images/coffee-ice-cream-sandwiches/peets-coffee/hero.webp)
 
 ### Description
 

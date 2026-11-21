@@ -2,7 +2,7 @@
 title: Lavender Latte
 author: Peet's Coffee
 date_added: 2025-05-05
-image: lavender-latte.webp
+image: lavender-latte/peets-coffee/hero.webp
 categories: [Non-Alcoholic Drink, Coffee]
 ---
 
@@ -10,7 +10,7 @@ categories: [Non-Alcoholic Drink, Coffee]
 
 #### [Peet's Coffee](/authors/peets-coffee/)
 
-![Lavender Latte](/images/lavender-latte.webp)
+![Lavender Latte](/images/lavender-latte/peets-coffee/hero.webp)
 
 ### Description
 

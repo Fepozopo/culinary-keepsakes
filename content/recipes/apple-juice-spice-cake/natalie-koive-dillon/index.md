@@ -2,7 +2,7 @@
 title: Apple Juice Spice Cake
 author: Natalie Koive (Dillon)
 date_added: 2026-07-16
-image: apple-juice-spice-cake.webp
+image: apple-juice-spice-cake/natalie-koive-dillon/hero.webp
 categories: [Baked Good, Dessert]
 ---
 
@@ -10,7 +10,7 @@ categories: [Baked Good, Dessert]
 
 #### [Natalie Koive (Dillon)](/authors/natalie-koive-dillon/)
 
-![Apple Juice Spice Cake](/images/apple-juice-spice-cake.webp)
+![Apple Juice Spice Cake](/images/apple-juice-spice-cake/natalie-koive-dillon/hero.webp)
 
 ### Description
 

@@ -1,54 +1,57 @@
 #!/bin/bash
-# This script processes PNG, JPEG, WebP, and HEIC images into optimized WebP assets using ImageMagick.
-# It also moves the original source images to a backup directory.
+# Converts recipe hero and step photos with ImageMagick, backs up their originals,
+# and builds the static site. Run from the repository root.
+set -o pipefail
 
-# Source directory for the original images
-SOURCE_DIR="new_images/"
-
-# Destination directory for the converted WebP images
-DEST_DIR="static/images/"
-
-# Backup directory for the original images
-BACKUP_DIR="backup/original_images/"
-
-# Ensure the destination directory and the backup directory exists
-mkdir -p "$DEST_DIR"
-mkdir -p "$BACKUP_DIR"
+SOURCE_DIR="new_images"
+DEST_DIR="static/images"
+BACKUP_DIR="backup/original_images"
 
 # Image dimensions and quality balance recipe-page clarity against faster card loading.
 FULL_MAX_DIMENSION="1600"
 FULL_QUALITY="80"
 CARD_DIMENSION="600"
 CARD_QUALITY="75"
-CONVERSION_FAILED=0
 
-# Generate both assets before backing up an original so a failed thumbnail conversion never loses source material.
-while IFS= read -r -d '' FILE; do
-  FILENAME=$(basename "$FILE")
-  FILENAME_WITHOUT_EXT="${FILENAME%.*}"
-  FULL_OUTPUT_FILE="$DEST_DIR/$FILENAME_WITHOUT_EXT.webp"
-  CARD_OUTPUT_FILE="$DEST_DIR/$FILENAME_WITHOUT_EXT-card.webp"
-
-  echo "Processing: $FILE -> $FULL_OUTPUT_FILE and $CARD_OUTPUT_FILE"
-  if magick "$FILE" -strip -resize "${FULL_MAX_DIMENSION}x${FULL_MAX_DIMENSION}>" -quality "$FULL_QUALITY" "$FULL_OUTPUT_FILE" && \
-    magick "$FILE" -strip -resize "${CARD_DIMENSION}x${CARD_DIMENSION}^" -gravity center -extent "${CARD_DIMENSION}x${CARD_DIMENSION}" -quality "$CARD_QUALITY" "$CARD_OUTPUT_FILE"; then
-    # Only move the original after both published assets exist.
-    mv "$FILE" "$BACKUP_DIR"
-    echo "Successfully created recipe and card images for: $FILENAME"
-  else
-    echo "Error creating recipe and card images for: $FILE"
-    CONVERSION_FAILED=1
+# process_image accepts one source path and returns nonzero if conversion or backup fails.
+# Only the hero produces a listing thumbnail; step images are used at recipe-page size.
+process_image() {
+  local file="$1"
+  local relative="${file#"$SOURCE_DIR"/}"
+  local stem="${relative%.*}"
+  if [[ ! "$stem" =~ ^[^/]+/[^/]+/(hero|step-[0-9]{2,})$ ]]; then
+    echo "Invalid recipe image path: $file (expected $SOURCE_DIR/<recipe-slug>/<author-slug>/hero or step-NN, with an image extension)" >&2
+    return 1
   fi
-# Match extensions case-insensitively because supplied camera exports may use uppercase extensions.
-# ImageMagick's HEIC decoder normalizes camera HEIC files into the same WebP output pipeline as other sources.
-done < <(find "$SOURCE_DIR" -maxdepth 1 -type f \( -iname "*.png" -o -iname "*.jpeg" -o -iname "*.jpg" -o -iname "*.webp" -o -iname "*.heic" \) -print0)
 
-if [ "$CONVERSION_FAILED" -ne 0 ]; then
-  echo "Image processing failed; original files remain in $SOURCE_DIR."
-  exit 1
+  local recipe_dir="${stem%/*}"
+  local backup_dir="$BACKUP_DIR/$recipe_dir"
+  local full_output="$DEST_DIR/$stem.webp"
+  mkdir -p "$DEST_DIR/$recipe_dir" "$backup_dir" || return 1
+
+  echo "Processing: $file -> $full_output"
+  # ImageMagick strips source metadata and caps recipe-page dimensions without upscaling.
+  magick "$file" -strip -resize "${FULL_MAX_DIMENSION}x${FULL_MAX_DIMENSION}>" -quality "$FULL_QUALITY" "$full_output" || return 1
+  if [[ "${stem##*/}" == "hero" ]]; then
+    # ImageMagick scales and center-crops the original to fill the square listing card.
+    magick "$file" -strip -resize "${CARD_DIMENSION}x${CARD_DIMENSION}^" -gravity center -extent "${CARD_DIMENSION}x${CARD_DIMENSION}" -quality "$CARD_QUALITY" "$DEST_DIR/$recipe_dir/card.webp" || return 1
+  fi
+  # Keep the original in the intake directory unless all its required outputs were written.
+  mv "$file" "$backup_dir/"
+}
+
+# A fresh checkout need not have an intake directory. Case-insensitive matching accepts camera exports.
+if [[ -d "$SOURCE_DIR" ]]; then
+  if ! find "$SOURCE_DIR" -type f \( -iname "*.png" -o -iname "*.jpeg" -o -iname "*.jpg" -o -iname "*.webp" -o -iname "*.heic" \) -print0 |
+    while IFS= read -r -d '' file; do
+      process_image "$file" || exit 1
+    done; then
+    echo "Image processing failed; unprocessed originals remain in $SOURCE_DIR." >&2
+    exit 1
+  fi
 fi
 
-echo "Image processing complete. Original images have been backed up."
+echo "Image processing complete."
 
 # Compile the Go application.
 go build -o bin/app src/main.go

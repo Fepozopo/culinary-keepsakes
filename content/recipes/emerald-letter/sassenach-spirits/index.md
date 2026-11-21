@@ -2,7 +2,7 @@
 title: Emerald Letter
 author: Sassenach Spirits
 date_added: 2026-07-19
-image: emerald-letter.webp
+image: emerald-letter/sassenach-spirits/hero.webp
 categories: [Cocktail, Scottish]
 ---
 
@@ -10,7 +10,7 @@ categories: [Cocktail, Scottish]
 
 #### [Sassenach Spirits](/authors/sassenach-spirits/)
 
-![Emerald Letter](/images/emerald-letter.webp)
+![Emerald Letter](/images/emerald-letter/sassenach-spirits/hero.webp)
 
 ### Description
 

@@ -2,7 +2,7 @@
 title: Greek Pasteli
 author: Natalie Koive (Dillon)
 date_added: 2026-07-16
-image: greek-pasteli.webp
+image: greek-pasteli/natalie-koive-dillon/hero.webp
 categories: [Baked Good, Greek]
 ---
 
@@ -10,7 +10,7 @@ categories: [Baked Good, Greek]
 
 #### [Natalie Koive (Dillon)](/authors/natalie-koive-dillon/)
 
-![Greek Pasteli](/images/greek-pasteli.webp)
+![Greek Pasteli](/images/greek-pasteli/natalie-koive-dillon/hero.webp)
 
 ### Description
 

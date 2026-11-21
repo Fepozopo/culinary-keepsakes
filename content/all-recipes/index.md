@@ -7,7 +7,7 @@
 <div class="row" style="margin-top:2em; margin-bottom:2em; gap:1.5em;">
   <div class="col col-4">
     <a class="card card-link" href="/recipes/apple-juice-spice-cake/natalie-koive-dillon/">
-      <img src="/images/apple-juice-spice-cake-card.webp" alt="Apple Juice Spice Cake" loading="lazy" decoding="async">
+      <img src="/images/apple-juice-spice-cake/natalie-koive-dillon/card.webp" alt="Apple Juice Spice Cake" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Apple Juice Spice Cake</div>
         <div class="author">Natalie Koive (Dillon)</div>
@@ -16,7 +16,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/baklava/natalie-koive-dillon/">
-      <img src="/images/baklava-card.webp" alt="Baklava" loading="lazy" decoding="async">
+      <img src="/images/baklava/natalie-koive-dillon/card.webp" alt="Baklava" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Baklava</div>
         <div class="author">Natalie Koive (Dillon)</div>
@@ -25,7 +25,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/banana-bread/pernilla-stryker/">
-      <img src="/images/banana-bread-card.webp" alt="Banana Bread" loading="lazy" decoding="async">
+      <img src="/images/banana-bread/pernilla-stryker/card.webp" alt="Banana Bread" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Banana Bread</div>
         <div class="author">Pernilla Stryker</div>
@@ -34,7 +34,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/bear-necessities/sassenach-spirits/">
-      <img src="/images/bear-necessities-card.webp" alt="Bear Necessities" loading="lazy" decoding="async">
+      <img src="/images/bear-necessities/sassenach-spirits/card.webp" alt="Bear Necessities" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Bear Necessities</div>
         <div class="author">Sassenach Spirits</div>
@@ -43,7 +43,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/black-tie/peets-coffee/">
-      <img src="/images/black-tie-card.webp" alt="Black Tie" loading="lazy" decoding="async">
+      <img src="/images/black-tie/peets-coffee/card.webp" alt="Black Tie" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Black Tie</div>
         <div class="author">Peet&#39;s Coffee</div>
@@ -52,7 +52,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/candied-cherry-cookies/jean-navin/">
-      <img src="/images/candied-cherry-cookies-card.webp" alt="Candied Cherry Cookies" loading="lazy" decoding="async">
+      <img src="/images/candied-cherry-cookies/jean-navin/card.webp" alt="Candied Cherry Cookies" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Candied Cherry Cookies</div>
         <div class="author">Jean Navin</div>
@@ -61,7 +61,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/cannon-fodder/sassenach-spirits/">
-      <img src="/images/cannon-fodder-card.webp" alt="Cannon Fodder" loading="lazy" decoding="async">
+      <img src="/images/cannon-fodder/sassenach-spirits/card.webp" alt="Cannon Fodder" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Cannon Fodder</div>
         <div class="author">Sassenach Spirits</div>
@@ -70,7 +70,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/rum-and-coke/carlos-llanso/">
-      <img src="/images/rum-and-coke-card.webp" alt="Carlos’ Preferred Rum and Coke" loading="lazy" decoding="async">
+      <img src="/images/rum-and-coke/carlos-llanso/card.webp" alt="Carlos’ Preferred Rum and Coke" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Carlos’ Preferred Rum and Coke</div>
         <div class="author">Carlos Llanso</div>
@@ -79,7 +79,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/chicken-enchilada/melissa-navin/">
-      <img src="/images/chicken-enchilada-card.webp" alt="Chicken Enchilada" loading="lazy" decoding="async">
+      <img src="/images/chicken-enchilada/melissa-navin/card.webp" alt="Chicken Enchilada" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Chicken Enchilada</div>
         <div class="author">Melissa Navin</div>
@@ -88,7 +88,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/coffee-ice-cream-sandwiches/peets-coffee/">
-      <img src="/images/coffee-ice-cream-sandwiches-card.webp" alt="Coffee Ice Cream Sandwiches" loading="lazy" decoding="async">
+      <img src="/images/coffee-ice-cream-sandwiches/peets-coffee/card.webp" alt="Coffee Ice Cream Sandwiches" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Coffee Ice Cream Sandwiches</div>
         <div class="author">Peet&#39;s Coffee</div>
@@ -97,7 +97,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/cranachan/sassenach-spirits/">
-      <img src="/images/cranachan-card.webp" alt="Cranachan" loading="lazy" decoding="async">
+      <img src="/images/cranachan/sassenach-spirits/card.webp" alt="Cranachan" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Cranachan</div>
         <div class="author">Sassenach Spirits</div>
@@ -106,7 +106,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/creme-de-menthe-cake/renee-duprey/">
-      <img src="/images/creme-de-menthe-cake-card.webp" alt="Creme de Menthe Cake" loading="lazy" decoding="async">
+      <img src="/images/creme-de-menthe-cake/renee-duprey/card.webp" alt="Creme de Menthe Cake" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Creme de Menthe Cake</div>
         <div class="author">Renee DuPrey</div>
@@ -115,7 +115,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/emerald-letter/sassenach-spirits/">
-      <img src="/images/emerald-letter-card.webp" alt="Emerald Letter" loading="lazy" decoding="async">
+      <img src="/images/emerald-letter/sassenach-spirits/card.webp" alt="Emerald Letter" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Emerald Letter</div>
         <div class="author">Sassenach Spirits</div>
@@ -124,7 +124,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/fiery-cross/sassenach-spirits/">
-      <img src="/images/fiery-cross-card.webp" alt="Fiery Cross" loading="lazy" decoding="async">
+      <img src="/images/fiery-cross/sassenach-spirits/card.webp" alt="Fiery Cross" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Fiery Cross</div>
         <div class="author">Sassenach Spirits</div>
@@ -133,7 +133,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/friend-or-foe/sassenach-spirits/">
-      <img src="/images/friend-or-foe-card.webp" alt="Friend Or Foe" loading="lazy" decoding="async">
+      <img src="/images/friend-or-foe/sassenach-spirits/card.webp" alt="Friend Or Foe" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Friend Or Foe</div>
         <div class="author">Sassenach Spirits</div>
@@ -142,7 +142,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/greek-pasteli/natalie-koive-dillon/">
-      <img src="/images/greek-pasteli-card.webp" alt="Greek Pasteli" loading="lazy" decoding="async">
+      <img src="/images/greek-pasteli/natalie-koive-dillon/card.webp" alt="Greek Pasteli" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Greek Pasteli</div>
         <div class="author">Natalie Koive (Dillon)</div>
@@ -151,7 +151,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/guiding-light/sassenach-spirits/">
-      <img src="/images/guiding-light-card.webp" alt="Guiding Light" loading="lazy" decoding="async">
+      <img src="/images/guiding-light/sassenach-spirits/card.webp" alt="Guiding Light" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Guiding Light</div>
         <div class="author">Sassenach Spirits</div>
@@ -160,7 +160,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/harvest-apple-ginger/sassenach-spirits/">
-      <img src="/images/harvest-apple-ginger-card.webp" alt="Harvest Apple Ginger" loading="lazy" decoding="async">
+      <img src="/images/harvest-apple-ginger/sassenach-spirits/card.webp" alt="Harvest Apple Ginger" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Harvest Apple Ginger</div>
         <div class="author">Sassenach Spirits</div>
@@ -169,7 +169,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/hidden-history/sassenach-spirits/">
-      <img src="/images/hidden-history-card.webp" alt="Hidden History" loading="lazy" decoding="async">
+      <img src="/images/hidden-history/sassenach-spirits/card.webp" alt="Hidden History" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Hidden History</div>
         <div class="author">Sassenach Spirits</div>
@@ -178,7 +178,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/ho-ho-bars/renee-duprey/">
-      <img src="/images/ho-ho-bars-card.webp" alt="Ho Ho Bars" loading="lazy" decoding="async">
+      <img src="/images/ho-ho-bars/renee-duprey/card.webp" alt="Ho Ho Bars" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Ho Ho Bars</div>
         <div class="author">Renee DuPrey</div>
@@ -187,7 +187,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/jamie-fraser-vesper/sassenach-spirits/">
-      <img src="/images/jamie-fraser-vesper-card.webp" alt="Jamie Fraser Vesper" loading="lazy" decoding="async">
+      <img src="/images/jamie-fraser-vesper/sassenach-spirits/card.webp" alt="Jamie Fraser Vesper" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Jamie Fraser Vesper</div>
         <div class="author">Sassenach Spirits</div>
@@ -196,7 +196,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/lavender-latte/peets-coffee/">
-      <img src="/images/lavender-latte-card.webp" alt="Lavender Latte" loading="lazy" decoding="async">
+      <img src="/images/lavender-latte/peets-coffee/card.webp" alt="Lavender Latte" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Lavender Latte</div>
         <div class="author">Peet&#39;s Coffee</div>
@@ -205,7 +205,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/major-coffee-rub/peets-coffee/">
-      <img src="/images/major-coffee-rub-card.webp" alt="Major Coffee Rub" loading="lazy" decoding="async">
+      <img src="/images/major-coffee-rub/peets-coffee/card.webp" alt="Major Coffee Rub" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Major Coffee Rub</div>
         <div class="author">Peet&#39;s Coffee</div>
@@ -214,7 +214,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/milk-caramels/jean-navin/">
-      <img src="/images/milk-caramels-card.webp" alt="Milk Caramels" loading="lazy" decoding="async">
+      <img src="/images/milk-caramels/jean-navin/card.webp" alt="Milk Caramels" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Milk Caramels</div>
         <div class="author">Jean Navin</div>
@@ -223,7 +223,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/orange-julius/renee-duprey/">
-      <img src="/images/orange-julius-card.webp" alt="Orange Julius" loading="lazy" decoding="async">
+      <img src="/images/orange-julius/renee-duprey/card.webp" alt="Orange Julius" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Orange Julius</div>
         <div class="author">Renee DuPrey</div>
@@ -232,7 +232,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/penicillin/sassenach-spirits/">
-      <img src="/images/penicillin-card.webp" alt="Penicillin" loading="lazy" decoding="async">
+      <img src="/images/penicillin/sassenach-spirits/card.webp" alt="Penicillin" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Penicillin</div>
         <div class="author">Sassenach Spirits</div>
@@ -241,7 +241,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/pinto-beans/aaron-franklin/">
-      <img src="/images/pinto-beans-card.webp" alt="Pinto Beans" loading="lazy" decoding="async">
+      <img src="/images/pinto-beans/aaron-franklin/card.webp" alt="Pinto Beans" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Pinto Beans</div>
         <div class="author">Aaron Franklin</div>
@@ -250,7 +250,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/pistachio-bread/renee-duprey/">
-      <img src="/images/pistachio-bread-card.webp" alt="Pistachio Bread" loading="lazy" decoding="async">
+      <img src="/images/pistachio-bread/renee-duprey/card.webp" alt="Pistachio Bread" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Pistachio Bread</div>
         <div class="author">Renee DuPrey</div>
@@ -259,7 +259,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/pizza-meat-loaf/grandma-navin/">
-      <img src="/images/pizza-meat-loaf-card.webp" alt="Pizza Meat Loaf" loading="lazy" decoding="async">
+      <img src="/images/pizza-meat-loaf/grandma-navin/card.webp" alt="Pizza Meat Loaf" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Pizza Meat Loaf</div>
         <div class="author">Grandma Navin</div>
@@ -268,7 +268,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/sassenach-carajillo/sassenach-spirits/">
-      <img src="/images/sassenach-carajillo-card.webp" alt="Sassenach Carajillo" loading="lazy" decoding="async">
+      <img src="/images/sassenach-carajillo/sassenach-spirits/card.webp" alt="Sassenach Carajillo" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Sassenach Carajillo</div>
         <div class="author">Sassenach Spirits</div>
@@ -277,7 +277,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/sauerkraut/sassenach-spirits/">
-      <img src="/images/sauerkraut-card.webp" alt="Sauerkraut" loading="lazy" decoding="async">
+      <img src="/images/sauerkraut/sassenach-spirits/card.webp" alt="Sauerkraut" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Sauerkraut</div>
         <div class="author">Sassenach Spirits</div>
@@ -286,7 +286,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/scotsmans-eggnog/sassenach-spirits/">
-      <img src="/images/scotsmans-eggnog-card.webp" alt="Scotsman&#39;s Eggnog" loading="lazy" decoding="async">
+      <img src="/images/scotsmans-eggnog/sassenach-spirits/card.webp" alt="Scotsman&#39;s Eggnog" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Scotsman&#39;s Eggnog</div>
         <div class="author">Sassenach Spirits</div>
@@ -295,7 +295,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/blueberry-buckle/sherri-hanke/">
-      <img src="/images/blueberry-buckle-card.webp" alt="Sherri&#39;s Famous Blueberry Buckle" loading="lazy" decoding="async">
+      <img src="/images/blueberry-buckle/sherri-hanke/card.webp" alt="Sherri&#39;s Famous Blueberry Buckle" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Sherri&#39;s Famous Blueberry Buckle</div>
         <div class="author">Sherri Hanke</div>
@@ -304,7 +304,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/weak-at-the-bees-knees/sassenach-spirits/">
-      <img src="/images/weak-at-the-bees-knees-card.webp" alt="Weak at the Bee’s Knees" loading="lazy" decoding="async">
+      <img src="/images/weak-at-the-bees-knees/sassenach-spirits/card.webp" alt="Weak at the Bee’s Knees" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Weak at the Bee’s Knees</div>
         <div class="author">Sassenach Spirits</div>
@@ -313,7 +313,7 @@
   </div>
   <div class="col col-4">
     <a class="card card-link" href="/recipes/whisky-roasted-peaches/sassenach-spirits/">
-      <img src="/images/whisky-roasted-peaches-card.webp" alt="Whisky Roasted Peaches" loading="lazy" decoding="async">
+      <img src="/images/whisky-roasted-peaches/sassenach-spirits/card.webp" alt="Whisky Roasted Peaches" loading="lazy" decoding="async">
       <div class="card-body">
         <div style="font-weight:bold;">Whisky Roasted Peaches</div>
         <div class="author">Sassenach Spirits</div>

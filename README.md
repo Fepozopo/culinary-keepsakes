@@ -27,12 +27,12 @@ Culinary Keepsakes is a project designed to store recipes I've come across over 
    title: Recipe Title
    author: Author Name
    date_added: YYYY-MM-DD
-   image: recipe-image.webp
+   image: <recipe-slug>/<author-slug>/hero.webp
    categories: [Dessert, Holiday]
    ---
    ```
    The optional `categories` field is a free-form YAML flow list. A recipe is listed on every generated category page named in that list. The `date_added` value is the date the recipe was added to this site and should not change when the recipe is edited. The title must match the recipe's `#` heading, and the declared image must also appear in the recipe body.
-2. Place a PNG, JPEG, or WebP source image in `new_images/` before running the build script. The script creates an optimized recipe-page WebP image (`recipe-image.webp`) and a 600×600 cropped card thumbnail (`recipe-image-card.webp`) in `static/images/`, then moves the source image to `backup/original_images/`. Use the recipe-page `.webp` filename in both the metadata and recipe image Markdown; card pages use the derived thumbnail automatically.
+2. Place the main photo in `new_images/<recipe-slug>/<author-slug>/` as `hero.jpg`, and name optional instruction photos `step-01.jpg`, `step-02.jpg`, and so on. PNG, JPEG, WebP, and HEIC are supported. The build writes the optimized WebPs to the matching directory under `static/images/`, creates a 600×600 `card.webp` from the hero only, and moves the originals to the matching directory under `backup/original_images/`. In the recipe body, use `/images/<recipe-slug>/<author-slug>/hero.webp` and `/images/<recipe-slug>/<author-slug>/step-01.webp`, with descriptive alt text. Card pages use `card.webp` automatically.
 3. Build the project:
    ```bash
    ./build.sh

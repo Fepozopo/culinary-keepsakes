@@ -2,7 +2,7 @@
 title: Pizza Meat Loaf
 author: Grandma Navin
 date_added: 2026-01-09
-image: pizza-meat-loaf.webp
+image: pizza-meat-loaf/grandma-navin/hero.webp
 categories: [Main Dish]
 ---
 
@@ -10,7 +10,7 @@ categories: [Main Dish]
 
 #### [Grandma Navin](/authors/grandma-navin/)
 
-![Pizza Meat Loaf](/images/pizza-meat-loaf.webp)
+![Pizza Meat Loaf](/images/pizza-meat-loaf/grandma-navin/hero.webp)
 
 ### Description
 

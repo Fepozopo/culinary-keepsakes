@@ -2,7 +2,7 @@
 title: Orange Julius
 author: Renee DuPrey
 date_added: 2026-01-09
-image: orange-julius.webp
+image: orange-julius/renee-duprey/hero.webp
 categories: [Non-Alcoholic Drink]
 ---
 
@@ -10,7 +10,7 @@ categories: [Non-Alcoholic Drink]
 
 #### [Renee DuPrey](/authors/renee-duprey/)
 
-![Orange Julius](/images/orange-julius.webp)
+![Orange Julius](/images/orange-julius/renee-duprey/hero.webp)
 
 ### Description
 

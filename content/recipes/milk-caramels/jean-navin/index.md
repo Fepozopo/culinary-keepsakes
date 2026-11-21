@@ -2,7 +2,7 @@
 title: Milk Caramels
 author: Jean Navin
 date_added: 2025-12-20
-image: milk-caramels.webp
+image: milk-caramels/jean-navin/hero.webp
 categories: [Dessert]
 ---
 
@@ -10,7 +10,7 @@ categories: [Dessert]
 
 #### [Jean Navin](/authors/jean-navin/)
 
-![Milk Caramels](/images/milk-caramels.webp)
+![Milk Caramels](/images/milk-caramels/jean-navin/hero.webp)
 
 ### Description
 
