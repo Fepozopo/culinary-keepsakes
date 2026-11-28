@@ -16,6 +16,11 @@
     <div style="margin-top: 0.5em; font-weight: bold;">Candied Cherry Cookies</div>
     <div class="author">Jean Navin</div>
   </a>
+  <a href="/recipes/chewy-chocolate-cookies-with-coffee-buttercream/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
+    <img src="/images/chewy-chocolate-cookies-with-coffee-buttercream/peets-coffee/card.webp" alt="Chewy Chocolate Cookies with Coffee Buttercream" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
+    <div style="margin-top: 0.5em; font-weight: bold;">Chewy Chocolate Cookies with Coffee Buttercream</div>
+    <div class="author">Peet&#39;s Coffee</div>
+  </a>
   <a href="/recipes/coffee-ice-cream-sandwiches/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
     <img src="/images/coffee-ice-cream-sandwiches/peets-coffee/card.webp" alt="Coffee Ice Cream Sandwiches" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
     <div style="margin-top: 0.5em; font-weight: bold;">Coffee Ice Cream Sandwiches</div>
