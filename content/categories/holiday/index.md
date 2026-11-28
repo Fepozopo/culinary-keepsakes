@@ -6,8 +6,8 @@
     <div style="margin-top: 0.5em; font-weight: bold;">Baklava</div>
     <div class="author">Natalie Koive (Dillon)</div>
   </a>
-  <a href="/recipes/big-bang-white-chocolate-mocha/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/big-bang-white-chocolate-mocha/peets-coffee/card.webp" alt="Big Bang White Chocolate Mocha" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
+  <a href="/recipes/white-chocolate-mocha/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
+    <img src="/images/white-chocolate-mocha/peets-coffee/card.webp" alt="Big Bang White Chocolate Mocha" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
     <div style="margin-top: 0.5em; font-weight: bold;">Big Bang White Chocolate Mocha</div>
     <div class="author">Peet&#39;s Coffee</div>
   </a>
@@ -51,23 +51,23 @@
     <div style="margin-top: 0.5em; font-weight: bold;">The Bestie</div>
     <div class="author">Peet&#39;s Coffee</div>
   </a>
-  <a href="/recipes/ultra-derby-mocktail/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/ultra-derby-mocktail/peets-coffee/card.webp" alt="Ultra Derby Mocktail" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
+  <a href="/recipes/derby-mocktail/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
+    <img src="/images/derby-mocktail/peets-coffee/card.webp" alt="Ultra Derby Mocktail" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
     <div style="margin-top: 0.5em; font-weight: bold;">Ultra Derby Mocktail</div>
     <div class="author">Peet&#39;s Coffee</div>
   </a>
-  <a href="/recipes/ultra-eggnog-latte/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/ultra-eggnog-latte/peets-coffee/card.webp" alt="Ultra Eggnog Latte" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
+  <a href="/recipes/eggnog-latte/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
+    <img src="/images/eggnog-latte/peets-coffee/card.webp" alt="Ultra Eggnog Latte" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
     <div style="margin-top: 0.5em; font-weight: bold;">Ultra Eggnog Latte</div>
     <div class="author">Peet&#39;s Coffee</div>
   </a>
-  <a href="/recipes/ultra-espresso-martini/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/ultra-espresso-martini/peets-coffee/card.webp" alt="Ultra Espresso Martini" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
+  <a href="/recipes/espresso-martini/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
+    <img src="/images/espresso-martini/peets-coffee/card.webp" alt="Ultra Espresso Martini" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
     <div style="margin-top: 0.5em; font-weight: bold;">Ultra Espresso Martini</div>
     <div class="author">Peet&#39;s Coffee</div>
   </a>
-  <a href="/recipes/ultra-sparkling-tigers-eye-mocktail/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/ultra-sparkling-tigers-eye-mocktail/peets-coffee/card.webp" alt="Ultra Sparkling Tiger&#39;s Eye Mocktail" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
+  <a href="/recipes/sparkling-tigers-eye-mocktail/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
+    <img src="/images/sparkling-tigers-eye-mocktail/peets-coffee/card.webp" alt="Ultra Sparkling Tiger&#39;s Eye Mocktail" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
     <div style="margin-top: 0.5em; font-weight: bold;">Ultra Sparkling Tiger&#39;s Eye Mocktail</div>
     <div class="author">Peet&#39;s Coffee</div>
   </a>
