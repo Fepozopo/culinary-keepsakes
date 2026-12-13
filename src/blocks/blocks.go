@@ -170,11 +170,16 @@ func TextToChildren(text string) []nodes.HTMLNode {
 	return htmlNodes
 }
 
-// BlockToHTMLNode converts a block of markdown into an appropriate HTMLNode.
+// BlockToHTMLNode converts a Markdown block to an HTML node, passing through the trusted
+// HTML containers used by the site's templates without enclosing them in a paragraph.
 func BlockToHTMLNode(block string) nodes.HTMLNode {
-	blockType := BlockToBlockType(block)
+	for _, tag := range []string{"div", "figure", "section"} {
+		if (strings.HasPrefix(block, "<"+tag+" ") || strings.HasPrefix(block, "<"+tag+">")) && strings.HasSuffix(block, "</"+tag+">") {
+			return &nodes.LeafNode{Value: block}
+		}
+	}
 
-	switch blockType {
+	switch BlockToBlockType(block) {
 	case Heading:
 		level := len(strings.SplitN(block, " ", 2)[0]) // Count the number of # symbols
 		textContent := strings.TrimSpace(block[level+1:])
@@ -309,9 +314,9 @@ func isImageOnlyBlock(block string) bool {
 	return strings.TrimSpace(markdownImagePattern.ReplaceAllString(trimmedBlock, "")) == ""
 }
 
-// MarkdownToHTMLNode converts a full Markdown document into a single HTMLNode.
+// MarkdownToHTMLNode converts a Markdown document to a container of rendered block nodes.
 // It keeps sequential ordered-list items in one list when image-only blocks appear between steps.
-func MarkdownToHTMLNode(markdown string) nodes.HTMLNode {
+func MarkdownToHTMLNode(markdown string) *nodes.ParentNode {
 	blocks := MarkdownToBlocks(markdown)
 	parentNode := &nodes.ParentNode{
 		Tag:      "div",

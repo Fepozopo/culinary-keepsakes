@@ -1,9 +1,9 @@
+<div class="eyebrow page-kicker">The recipe box</div>
+
 # Categories
 
-<div class="recipe-header">
-  <span class="subtitle">Categories (A-Z)</span>
-</div>
+Browse the collection by what you feel like making.
 
-<div class="row" style="margin-top:2em; gap:1rem;">
+<div class="card-grid directory-grid">
 {{ Categories }}
 </div>

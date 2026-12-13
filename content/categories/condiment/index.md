@@ -1,9 +1,13 @@
+<div class="eyebrow page-kicker"><a href="/categories/">&larr; All categories</a></div>
+
 # Condiment Recipes
 
-<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5em; margin-top: 2em; margin-bottom: 2em;">
-  <a href="/recipes/coffee-rub/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/coffee-rub/peets-coffee/card.webp" alt="Major Coffee Rub" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
-    <div style="margin-top: 0.5em; font-weight: bold;">Major Coffee Rub</div>
-    <div class="author">Peet&#39;s Coffee</div>
+<div class="card-grid">
+  <a class="recipe-card" href="/recipes/coffee-rub/peets-coffee/">
+    <img src="/images/coffee-rub/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Major Coffee Rub</span>
+      <span class="card-detail">Peet&#39;s Coffee</span>
+    </div>
   </a>
 </div>

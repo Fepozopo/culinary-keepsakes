@@ -1,59 +1,83 @@
+<div class="eyebrow page-kicker"><a href="/categories/">&larr; All categories</a></div>
+
 # Non-Alcoholic Drink Recipes
 
-<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5em; margin-top: 2em; margin-bottom: 2em;">
-  <a href="/recipes/white-chocolate-mocha/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/white-chocolate-mocha/peets-coffee/card.webp" alt="Big Bang White Chocolate Mocha" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
-    <div style="margin-top: 0.5em; font-weight: bold;">Big Bang White Chocolate Mocha</div>
-    <div class="author">Peet&#39;s Coffee</div>
+<div class="card-grid">
+  <a class="recipe-card" href="/recipes/white-chocolate-mocha/peets-coffee/">
+    <img src="/images/white-chocolate-mocha/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Big Bang White Chocolate Mocha</span>
+      <span class="card-detail">Peet&#39;s Coffee</span>
+    </div>
   </a>
-  <a href="/recipes/black-tie/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/black-tie/peets-coffee/card.webp" alt="Black Tie" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
-    <div style="margin-top: 0.5em; font-weight: bold;">Black Tie</div>
-    <div class="author">Peet&#39;s Coffee</div>
+  <a class="recipe-card" href="/recipes/black-tie/peets-coffee/">
+    <img src="/images/black-tie/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Black Tie</span>
+      <span class="card-detail">Peet&#39;s Coffee</span>
+    </div>
   </a>
-  <a href="/recipes/dark-chocolate-cherry-mocha/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/dark-chocolate-cherry-mocha/peets-coffee/card.webp" alt="Dark Chocolate Cherry Mocha" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
-    <div style="margin-top: 0.5em; font-weight: bold;">Dark Chocolate Cherry Mocha</div>
-    <div class="author">Peet&#39;s Coffee</div>
+  <a class="recipe-card" href="/recipes/dark-chocolate-cherry-mocha/peets-coffee/">
+    <img src="/images/dark-chocolate-cherry-mocha/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Dark Chocolate Cherry Mocha</span>
+      <span class="card-detail">Peet&#39;s Coffee</span>
+    </div>
   </a>
-  <a href="/recipes/ginger-spritz-mocktail/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/ginger-spritz-mocktail/peets-coffee/card.webp" alt="Ginger Spritz Mocktail" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
-    <div style="margin-top: 0.5em; font-weight: bold;">Ginger Spritz Mocktail</div>
-    <div class="author">Peet&#39;s Coffee</div>
+  <a class="recipe-card" href="/recipes/ginger-spritz-mocktail/peets-coffee/">
+    <img src="/images/ginger-spritz-mocktail/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Ginger Spritz Mocktail</span>
+      <span class="card-detail">Peet&#39;s Coffee</span>
+    </div>
   </a>
-  <a href="/recipes/lavender-latte/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/lavender-latte/peets-coffee/card.webp" alt="Lavender Latte" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
-    <div style="margin-top: 0.5em; font-weight: bold;">Lavender Latte</div>
-    <div class="author">Peet&#39;s Coffee</div>
+  <a class="recipe-card" href="/recipes/lavender-latte/peets-coffee/">
+    <img src="/images/lavender-latte/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Lavender Latte</span>
+      <span class="card-detail">Peet&#39;s Coffee</span>
+    </div>
   </a>
-  <a href="/recipes/orange-julius/renee-duprey/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/orange-julius/renee-duprey/card.webp" alt="Orange Julius" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
-    <div style="margin-top: 0.5em; font-weight: bold;">Orange Julius</div>
-    <div class="author">Renee DuPrey</div>
+  <a class="recipe-card" href="/recipes/orange-julius/renee-duprey/">
+    <img src="/images/orange-julius/renee-duprey/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Orange Julius</span>
+      <span class="card-detail">Renee DuPrey</span>
+    </div>
   </a>
-  <a href="/recipes/peppermint-mocha/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/peppermint-mocha/peets-coffee/card.webp" alt="Peppermint Mocha" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
-    <div style="margin-top: 0.5em; font-weight: bold;">Peppermint Mocha</div>
-    <div class="author">Peet&#39;s Coffee</div>
+  <a class="recipe-card" href="/recipes/peppermint-mocha/peets-coffee/">
+    <img src="/images/peppermint-mocha/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Peppermint Mocha</span>
+      <span class="card-detail">Peet&#39;s Coffee</span>
+    </div>
   </a>
-  <a href="/recipes/the-bestie/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/the-bestie/peets-coffee/card.webp" alt="The Bestie" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
-    <div style="margin-top: 0.5em; font-weight: bold;">The Bestie</div>
-    <div class="author">Peet&#39;s Coffee</div>
+  <a class="recipe-card" href="/recipes/the-bestie/peets-coffee/">
+    <img src="/images/the-bestie/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">The Bestie</span>
+      <span class="card-detail">Peet&#39;s Coffee</span>
+    </div>
   </a>
-  <a href="/recipes/derby-mocktail/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/derby-mocktail/peets-coffee/card.webp" alt="Ultra Derby Mocktail" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
-    <div style="margin-top: 0.5em; font-weight: bold;">Ultra Derby Mocktail</div>
-    <div class="author">Peet&#39;s Coffee</div>
+  <a class="recipe-card" href="/recipes/derby-mocktail/peets-coffee/">
+    <img src="/images/derby-mocktail/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Ultra Derby Mocktail</span>
+      <span class="card-detail">Peet&#39;s Coffee</span>
+    </div>
   </a>
-  <a href="/recipes/eggnog-latte/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/eggnog-latte/peets-coffee/card.webp" alt="Ultra Eggnog Latte" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
-    <div style="margin-top: 0.5em; font-weight: bold;">Ultra Eggnog Latte</div>
-    <div class="author">Peet&#39;s Coffee</div>
+  <a class="recipe-card" href="/recipes/eggnog-latte/peets-coffee/">
+    <img src="/images/eggnog-latte/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Ultra Eggnog Latte</span>
+      <span class="card-detail">Peet&#39;s Coffee</span>
+    </div>
   </a>
-  <a href="/recipes/sparkling-tigers-eye-mocktail/peets-coffee/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/sparkling-tigers-eye-mocktail/peets-coffee/card.webp" alt="Ultra Sparkling Tiger&#39;s Eye Mocktail" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
-    <div style="margin-top: 0.5em; font-weight: bold;">Ultra Sparkling Tiger&#39;s Eye Mocktail</div>
-    <div class="author">Peet&#39;s Coffee</div>
+  <a class="recipe-card" href="/recipes/sparkling-tigers-eye-mocktail/peets-coffee/">
+    <img src="/images/sparkling-tigers-eye-mocktail/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Ultra Sparkling Tiger&#39;s Eye Mocktail</span>
+      <span class="card-detail">Peet&#39;s Coffee</span>
+    </div>
   </a>
 </div>

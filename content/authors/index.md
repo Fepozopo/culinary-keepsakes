@@ -1,20 +1,56 @@
+<div class="eyebrow page-kicker">The recipe box</div>
+
 # Authors
 
-<div class="recipe-header">
-  <span class="subtitle">Authors (A-Z)</span>
-</div>
+Browse recipes by the people and places they came from.
 
-<div class="row" style="margin-top:2em; gap:1rem;">
-  <div class="col col-4"><a class="card card-link" href="/authors/aaron-franklin/"><div class="card-body">Aaron Franklin (1 recipe)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/authors/aunt-lou/"><div class="card-body">Aunt Lou (1 recipe)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/authors/carlos-llanso/"><div class="card-body">Carlos Llanso (1 recipe)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/authors/grandma-navin/"><div class="card-body">Grandma Navin (1 recipe)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/authors/jean-navin/"><div class="card-body">Jean Navin (5 recipes)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/authors/melissa-navin/"><div class="card-body">Melissa Navin (1 recipe)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/authors/natalie-koive-dillon/"><div class="card-body">Natalie Koive (Dillon) (3 recipes)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/authors/peets-coffee/"><div class="card-body">Peet&#39;s Coffee (14 recipes)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/authors/pernilla-stryker/"><div class="card-body">Pernilla Stryker (1 recipe)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/authors/renee-duprey/"><div class="card-body">Renee DuPrey (4 recipes)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/authors/sassenach-spirits/"><div class="card-body">Sassenach Spirits (16 recipes)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/authors/sherri-hanke/"><div class="card-body">Sherri Hanke (1 recipe)</div></a></div>
+<div class="card-grid directory-grid">
+  <a class="directory-card" href="/authors/aaron-franklin/">
+    <span class="card-title">Aaron Franklin</span>
+    <span class="card-detail">1 recipe</span>
+  </a>
+  <a class="directory-card" href="/authors/aunt-lou/">
+    <span class="card-title">Aunt Lou</span>
+    <span class="card-detail">1 recipe</span>
+  </a>
+  <a class="directory-card" href="/authors/carlos-llanso/">
+    <span class="card-title">Carlos Llanso</span>
+    <span class="card-detail">1 recipe</span>
+  </a>
+  <a class="directory-card" href="/authors/grandma-navin/">
+    <span class="card-title">Grandma Navin</span>
+    <span class="card-detail">1 recipe</span>
+  </a>
+  <a class="directory-card" href="/authors/jean-navin/">
+    <span class="card-title">Jean Navin</span>
+    <span class="card-detail">5 recipes</span>
+  </a>
+  <a class="directory-card" href="/authors/melissa-navin/">
+    <span class="card-title">Melissa Navin</span>
+    <span class="card-detail">1 recipe</span>
+  </a>
+  <a class="directory-card" href="/authors/natalie-koive-dillon/">
+    <span class="card-title">Natalie Koive (Dillon)</span>
+    <span class="card-detail">3 recipes</span>
+  </a>
+  <a class="directory-card" href="/authors/peets-coffee/">
+    <span class="card-title">Peet&#39;s Coffee</span>
+    <span class="card-detail">14 recipes</span>
+  </a>
+  <a class="directory-card" href="/authors/pernilla-stryker/">
+    <span class="card-title">Pernilla Stryker</span>
+    <span class="card-detail">1 recipe</span>
+  </a>
+  <a class="directory-card" href="/authors/renee-duprey/">
+    <span class="card-title">Renee DuPrey</span>
+    <span class="card-detail">4 recipes</span>
+  </a>
+  <a class="directory-card" href="/authors/sassenach-spirits/">
+    <span class="card-title">Sassenach Spirits</span>
+    <span class="card-detail">16 recipes</span>
+  </a>
+  <a class="directory-card" href="/authors/sherri-hanke/">
+    <span class="card-title">Sherri Hanke</span>
+    <span class="card-detail">1 recipe</span>
+  </a>
 </div>

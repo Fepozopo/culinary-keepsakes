@@ -1,9 +1,13 @@
+<div class="eyebrow page-kicker"><a href="/authors/">&larr; All authors</a></div>
+
 # Aaron Franklin's Recipes
 
-<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5em; margin-top: 2em; margin-bottom: 2em;">
-  <a href="/recipes/pinto-beans/aaron-franklin/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/pinto-beans/aaron-franklin/card.webp" alt="Pinto Beans" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
-    <div style="margin-top: 0.5em; font-weight: bold;">Pinto Beans</div>
-    <div class="author">Aaron Franklin</div>
+<div class="card-grid">
+  <a class="recipe-card" href="/recipes/pinto-beans/aaron-franklin/">
+    <img src="/images/pinto-beans/aaron-franklin/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Pinto Beans</span>
+      <span class="card-detail">Aaron Franklin</span>
+    </div>
   </a>
 </div>

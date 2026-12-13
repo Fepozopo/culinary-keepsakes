@@ -1,24 +1,34 @@
-// Site UI helpers: theme persistence and UI bindings
-(function () {
-  const doc = document.documentElement;
-  const saved = localStorage.getItem('theme');
-  if (saved) doc.setAttribute('data-theme', saved);
-  else if (!doc.getAttribute('data-theme')) doc.setAttribute('data-theme', 'dark');
-
-  function initThemeToggle() {
-    const btn = document.getElementById('theme-toggle');
-    if (!btn) return;
-    btn.addEventListener('click', () => {
-      const next = doc.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      doc.setAttribute('data-theme', next);
-      try { localStorage.setItem('theme', next); } catch (e) { /* ignore */ }
-    });
+/** Restores the reader's theme and enables the dark-mode toggle. */
+function initTheme() {
+  const root = document.documentElement;
+  const toggle = document.getElementById('theme-toggle');
+  let dark = false;
+  try {
+    dark = localStorage.getItem('theme') === 'dark';
+  } catch {
+    // A blocked storage API should not prevent changing the theme for this page.
   }
 
-  // Wait for DOM to be ready enough to find the toggle
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initThemeToggle);
-  } else {
-    initThemeToggle();
+  /** Updates the palette and announces whether dark mode is active. */
+  function applyTheme() {
+    root.dataset.theme = dark ? 'dark' : 'light';
+    toggle.setAttribute('aria-pressed', String(dark));
   }
-})();
+
+  /** Changes the theme and remembers the choice when browser storage is available. */
+  function toggleTheme() {
+    dark = !dark;
+    applyTheme();
+    try {
+      localStorage.setItem('theme', root.dataset.theme);
+    } catch {
+      // The palette has already changed even if the choice cannot be saved.
+    }
+  }
+
+  applyTheme();
+  toggle.addEventListener('click', toggleTheme);
+  toggle.hidden = false;
+}
+
+initTheme();

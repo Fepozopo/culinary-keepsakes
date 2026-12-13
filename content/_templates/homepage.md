@@ -1,11 +1,22 @@
+<div class="eyebrow page-kicker">A personal recipe box</div>
+
 # Culinary Keepsakes
 
-![Charcuterie Board](/images/charcuterie.webp)
-
-This is a collection of recipes that I have come across in my life. Some are my own, some are from family or friends, and some are from the internet. I hope you enjoy them as much as I do.
-
-<p class="subtitle">Most Recent Recipes</p>
-
-<div style="display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); gap: 1.5em; margin-top: 2em; margin-bottom: 2em;">
-{{ Recent Recipes }}
+<div class="home-intro">
+  <p>Family favorites, recipes from friends, and good things found along the way.</p>
+  <a class="button-link" href="/all-recipes/">Explore the recipe box <span aria-hidden="true">&rarr;</span></a>
 </div>
+
+<figure class="home-hero">
+  <img src="/images/charcuterie.webp" alt="Charcuterie board with cheeses, meats, and fruit">
+</figure>
+
+<section class="recent-recipes" aria-labelledby="recent-heading">
+  <div class="section-heading">
+    <h2 id="recent-heading">Recently added</h2>
+    <a href="/all-recipes/">View all recipes <span aria-hidden="true">&rarr;</span></a>
+  </div>
+  <div class="card-grid">
+{{ Recent Recipes }}
+  </div>
+</section>

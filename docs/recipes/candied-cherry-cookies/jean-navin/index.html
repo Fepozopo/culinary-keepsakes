@@ -1,37 +1,41 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Candied Cherry Cookies</title>
-  <link rel="stylesheet" href="/oat.css">
   <link rel="stylesheet" href="/site.css">
-</head>
-<body data-sidebar-layout>
-  <nav data-topnav>
-    <button data-sidebar-toggle aria-label="Toggle sidebar" class="btn">☰</button>
-    <a href="/" class="brand" style="margin-left:0.5rem; font-weight:700;">Culinary Keepsakes</a>
-    <div style="flex:1"></div>
-    <button id="theme-toggle" class="btn" aria-label="Toggle theme">Theme</button>
-  </nav>
-
-  <aside data-sidebar>
-    <nav>
-      <a href="/">Home</a>
-      <a href="/all-recipes/">All Recipes</a>
-      <a href="/authors/">Authors</a>
-      <a href="/categories/">Categories</a>
-      <a href="/contact/">Contact</a>
-    </nav>
-  </aside>
-
-  <main class="wrap">
-    <div class="container">
-      <div><h1>Candied Cherry Cookies</h1><h4><a href="/authors/jean-navin/">Jean Navin</a></h4><p><img alt="Candied Cherry Cookies" src="/images/candied-cherry-cookies/jean-navin/hero.webp" /></p><h3>Description</h3><p>This is a recipe for candied cherry cookies. It is a family recipe that my grandma would make every year. The cookies are soft and chewy, with a sweet cherry flavor. They are perfect for the holidays or any special occasion.</p><h3>Ingredients</h3><ul><li>1 cup butter</li><li>1 cup powdered sugar</li><li>1 egg</li><li>1 tsp vanilla</li><li>2 1/4 cups flour</li><li>1 cup pecan halves</li><li>2 cups candied cherries</li></ul><h3>Instructions</h3><ol><li>Cream butter and sifted sugar</li><li>Add egg and vanilla, mix well</li><li>Gradually add flour, mixing until combined</li><li>Fold in pecans and candied cherries (cut in half)</li><li>Divide dough into thirds</li><li>Shape into rolls 12 inches long</li><li>Wrap in waxed paper and chill for at least 3 hours</li><li>Cut into 1/8 inch slices and place on ungreased cookie sheet</li><li>Bake at 325 for 13-15 minutes until delicately browned on edges</li></ol><h3>Notes</h3><p>My grandma would always make these without the pecans, and they were still delicious, so you can leave them out if you prefer. Additionally, you can experiment with different types of nuts.</p></div>
-    </div>
-  </main>
-
-  <script src="/oat.js" defer></script>
   <script src="/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-bar">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 6c-2.6-2-6-2.4-9-1.5v14c3-.9 6.4-.5 9 1.5 2.6-2 6-2.4 9-1.5v-14c-3-.9-6.4-.5-9 1.5Zm0 0v14M6 9c1.1-.1 2 .1 3 .5M15 9.5c1-.4 1.9-.6 3-.5"/>
+        </svg>
+        Culinary Keepsakes
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/all-recipes/">All Recipes</a>
+        <a href="/categories/">Categories</a>
+        <a href="/authors/">Authors</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.8 14.2A9 9 0 0 1 9.8 3.2 9 9 0 1 0 20.8 14.2Z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main id="main" class="page" tabindex="-1">
+    <article class="recipe-sheet"><header class="recipe-heading"><div class="recipe-lead"><h1>Candied Cherry Cookies</h1><p class="recipe-byline"><a href="/authors/jean-navin/">Jean Navin</a></p><div class="recipe-description"><p>This is a recipe for candied cherry cookies. It is a family recipe that my grandma would make every year. The cookies are soft and chewy, with a sweet cherry flavor. They are perfect for the holidays or any special occasion.</p></div></div></header><figure class="recipe-hero"><img alt="Candied Cherry Cookies" src="/images/candied-cherry-cookies/jean-navin/hero.webp" /></figure><div class="recipe-columns"><section class="recipe-ingredients"><h2>Ingredients</h2><ul><li>1 cup butter</li><li>1 cup powdered sugar</li><li>1 egg</li><li>1 tsp vanilla</li><li>2 1/4 cups flour</li><li>1 cup pecan halves</li><li>2 cups candied cherries</li></ul></section><section class="recipe-directions"><h2>Directions</h2><ol><li>Cream butter and sifted sugar</li><li>Add egg and vanilla, mix well</li><li>Gradually add flour, mixing until combined</li><li>Fold in pecans and candied cherries (cut in half)</li><li>Divide dough into thirds</li><li>Shape into rolls 12 inches long</li><li>Wrap in waxed paper and chill for at least 3 hours</li><li>Cut into 1/8 inch slices and place on ungreased cookie sheet</li><li>Bake at 325 for 13-15 minutes until delicately browned on edges</li></ol></section></div><div class="recipe-notes"><h2>Notes</h2><p>My grandma would always make these without the pecans, and they were still delicious, so you can leave them out if you prefer. Additionally, you can experiment with different types of nuts.</p></div></article>
+  </main>
+  <footer class="site-footer">
+    <span>Culinary Keepsakes</span>
+    <a href="/all-recipes/">Back to the recipe box <span aria-hidden="true">&rarr;</span></a>
+  </footer>
 </body>
 </html>

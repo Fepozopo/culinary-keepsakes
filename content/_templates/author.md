@@ -1,5 +1,7 @@
+<div class="eyebrow page-kicker"><a href="/authors/">&larr; All authors</a></div>
+
 # {{ Author }}'s Recipes
 
-<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5em; margin-top: 2em; margin-bottom: 2em;">
+<div class="card-grid">
 {{ Author Recipes }}
 </div>

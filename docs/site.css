@@ -1,159 +1,591 @@
-/* Minimal overrides for consistent card images */
-/* Make card images square and cover the area */
-.card img {
+/* Cookbook palette, shared page layouts, recipe sheets, and print styles. */
+@font-face {
+  font-family: "Amatic SC";
+  src: url("fonts/amatic-sc-bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --background: #f5efe6;
+  --paper: #fffdf8;
+  --panel: #f0e9de;
+  --ink: #28231e;
+  --muted: #665a50;
+  --accent: #873f31;
+  --button-ink: #fffdf8;
+  --rule: #d9cbbd;
+  --radius: 1.2rem;
+  --gutter: clamp(1rem, 4vw, 3rem);
+  --page-width: 70rem;
+  --serif: Georgia, "Times New Roman", serif;
+  --display: "Amatic SC", Georgia, serif;
+  --label: system-ui, sans-serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #211b18;
+  --paper: #2b2420;
+  --panel: #362c26;
+  --ink: #f8eee2;
+  --muted: #d2c0af;
+  --accent: #efa995;
+  --button-ink: #2b2420;
+  --rule: #615146;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+  color: var(--ink);
+  font: 1.075rem/1.65 var(--serif);
+}
+
+h1, h2, h3, h4, p, figure, dl, dd {
+  margin: 0;
+}
+
+h1 {
+  font: 700 clamp(3rem, 8vw, 6.25rem)/0.98 var(--display);
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+h2, h3, h4 {
+  line-height: 1.2;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 1;
+  top: 0.75rem;
+  left: var(--gutter);
+  padding: 0.5rem 1rem;
+  background: var(--paper);
+  transform: translateY(-150%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+/* The simple header reflows instead of hiding navigation behind a menu. */
+.site-header {
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+}
+
+.site-bar, .page, .site-footer {
+  width: min(calc(100% - 2 * var(--gutter)), var(--page-width));
+  margin-inline: auto;
+}
+
+.site-bar {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  min-height: 4.7rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-right: auto;
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand svg, .theme-toggle svg {
+  width: 1.35rem;
+  height: 1.35rem;
+  flex: none;
+  color: var(--accent);
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 clamp(0.8rem, 2.7vw, 2rem);
+}
+
+.site-nav a {
+  padding-block: 0.6rem;
+  color: var(--muted);
+  font: 600 0.85rem/1.4 var(--label);
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.theme-toggle {
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: var(--paper);
+  cursor: pointer;
+}
+
+.theme-toggle:not([hidden]) {
+  display: grid;
+  place-items: center;
+}
+
+.theme-toggle:hover, .theme-toggle[aria-pressed="true"] {
+  background: var(--panel);
+}
+
+.page {
+  flex: 1;
+  padding-block: clamp(2rem, 5vw, 4rem) clamp(3rem, 7vw, 5.5rem);
+}
+
+.page > div > h1 + p {
+  margin-top: 1rem;
+  color: var(--muted);
+}
+
+.eyebrow, .recipe-facts dt {
+  color: var(--accent);
+  font: 700 0.72rem/1.4 var(--label);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.page-kicker {
+  margin-bottom: 0.8rem;
+}
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-block: 1.25rem 1.5rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.site-footer > span {
+  font-weight: 700;
+}
+
+/* Front cover and the shared recipe and directory cards. */
+.page > div:has(> .home-intro) > :is(.page-kicker, h1, .home-intro) {
+  text-align: center;
+}
+
+.home-intro p {
+  max-width: 34rem;
+  margin: 1rem auto 1.3rem;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 2.25vw, 1.3rem);
+}
+
+.button-link {
+  display: inline-flex;
+  gap: 0.7rem;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.6rem 1.1rem;
+  border-radius: 2rem;
+  background: var(--accent);
+  color: var(--button-ink);
+  font: 600 0.85rem/1.4 var(--label);
+  text-decoration: none;
+}
+
+.home-hero {
+  margin-block: 2rem clamp(2.75rem, 6vw, 4.25rem);
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+
+.home-hero img {
+  width: 100%;
+  aspect-ratio: 2.4;
+  object-fit: cover;
+  object-position: center 53%;
+}
+
+.section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.section-heading h2 {
+  font-size: clamp(1.55rem, 4vw, 2.25rem);
+  font-weight: 400;
+}
+
+.section-heading a {
+  font-size: 0.95rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 1.6rem);
+}
+
+.page > div > .card-grid {
+  margin-top: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.recipe-card, .directory-card {
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.recipe-card:hover, .directory-card:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+:is(.recipe-card, .directory-card):hover .card-title {
+  text-decoration: underline;
+}
+
+.recipe-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--panel);
+}
+
+.card-copy, .directory-card {
+  display: grid;
+  align-content: center;
+  gap: 0.3rem;
+  padding: clamp(0.8rem, 2.5vw, 1.25rem);
+}
+
+.card-title {
+  font-size: clamp(1.05rem, 2.3vw, 1.35rem);
+  line-height: 1.25;
+}
+
+.card-detail {
+  color: var(--muted);
+  font: 0.82rem/1.4 var(--label);
+}
+
+.directory-card {
+  border-radius: 0.8rem;
+  border-left: 3px solid var(--accent);
+}
+
+/* The recipe itself is a paper sheet, with ingredients readable at a glance. */
+.recipe-sheet {
+  --sheet-gap: clamp(1.2rem, 3vw, 2rem);
+  --panel-padding: clamp(1.1rem, 3vw, 1.6rem);
+  max-width: 62rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 4.7vw, 3rem);
+  overflow-wrap: anywhere;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+
+.recipe-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.3rem clamp(1.3rem, 3vw, 2.5rem);
+  margin-bottom: var(--sheet-gap);
+}
+
+.recipe-lead {
+  min-width: 0;
+  flex: 1;
+}
+
+.recipe-sheet h1 {
+  font-size: clamp(2.9rem, 7.4vw, 5.6rem);
+}
+
+.recipe-byline {
+  margin-top: 0.85rem;
+  font: 700 0.78rem/1.4 var(--label);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.recipe-description {
+  max-width: 43rem;
+  margin-top: 0.8rem;
+  color: var(--muted);
+}
+
+.recipe-description p + p, .recipe-notes p + p {
+  margin-top: 0.65rem;
+}
+
+.recipe-facts {
+  display: grid;
+  flex: 0 1 13rem;
+  gap: 0.8rem 1.5rem;
+  padding: 0.55rem 0 0.55rem 1rem;
+  border-left: 1px solid var(--rule);
+  font-size: 0.96rem;
+  line-height: 1.45;
+}
+
+.recipe-facts dt {
+  margin-bottom: 0.25rem;
+}
+
+.recipe-hero {
+  margin-bottom: var(--sheet-gap);
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+
+.recipe-hero img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  /* Plates and glassware tend to sit below center in the portrait originals. */
+  object-position: center 61%;
+}
+
+.recipe-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);
+  gap: var(--sheet-gap);
+}
+
+.recipe-columns:has(> :only-child) {
+  grid-template-columns: 1fr;
+}
+
+.recipe-ingredients {
+  padding: var(--panel-padding);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+
+.recipe-directions {
+  padding: var(--panel-padding) 0 0 var(--sheet-gap);
+  border-left: 1px solid var(--rule);
+}
+
+.recipe-directions:only-child {
+  padding: 0;
+  border: 0;
+}
+
+.recipe-columns h2 {
+  margin-bottom: 1rem;
+  font-size: clamp(1.2rem, 2.5vw, 1.65rem);
+  font-weight: 400;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+}
+
+.recipe-sheet h3, .recipe-sheet h4 {
+  margin-block: 1.2rem 0.55rem;
+  font-size: 1.02rem;
+}
+
+.recipe-sheet :is(ul, ol) {
+  margin-block: 0.5rem 0;
+  padding-inline-start: 1.35rem;
+}
+
+.recipe-sheet .recipe-ingredients ul {
+  /* Keep list semantics when removing the markers (Safari drops them for list-style: none). */
+  list-style-type: "";
+  padding-inline-start: 0;
+}
+
+.recipe-sheet li + li {
+  margin-top: 0.55rem;
+}
+
+.recipe-sheet li::marker {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.recipe-notes {
+  margin-top: var(--sheet-gap);
+  padding-top: var(--sheet-gap);
+  border-top: 1px solid var(--rule);
+}
+
+.recipe-notes h2 {
+  margin-bottom: 0.65rem;
+  font-size: 1.45rem;
+  font-weight: 400;
+}
+
+.recipe-notes h2:not(:first-child) {
+  margin-top: 1.5rem;
+}
+
+.recipe-sheet :is(.recipe-directions, .recipe-notes) p:has(> img) {
+  margin-block: 0.8rem;
+}
+
+.recipe-sheet :is(.recipe-directions, .recipe-notes) p > img {
+  width: auto;
+  max-height: 24rem;
+  border-radius: 0.6rem;
+  object-fit: contain;
+}
+
+/* Consecutive step photos share one Markdown paragraph. */
+.recipe-sheet p:has(> img + img) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 0.6rem;
+}
+
+@media (max-width: 45rem) {
+  .site-bar {
+    flex-wrap: wrap;
+    gap: 0.15rem 1rem;
+    padding-top: 0.35rem;
+  }
+
+  .brand {
+    min-height: 2.75rem;
+  }
+
+  .site-nav {
+    order: 1;
     width: 100%;
-    height: 220px; /* uniform height for cards */
-    object-fit: cover;
-    display: block;
-    border-radius: 6px 6px 0 0;
-}
+  }
 
-.card .card-body {
-    padding: 0.6rem;
-}
+  .home-hero img {
+    aspect-ratio: 16 / 10;
+  }
 
-/* Ensure card-link fills the column */
-.card-link {
-    display: block;
-    text-decoration: none;
-    color: inherit;
-    height: 100%;
-}
-
-/* Make the column cards stretch to equal height */
-.row {
-    align-items: stretch;
-}
-.col {
-    display: flex;
-}
-.col .card {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-}
-
-/* Small screens: slightly shorter images */
-@media (max-width: 768px) {
-    .card img {
-        height: 160px;
-    }
-}
-
-/* Fix for markdown-generated stray <p> wrapping block HTML
-   Some pages render <p><div> from the markdown converter; neutralize that
-   so recipe-header and row blocks aren't treated as inline and don't
-   cause layout clipping. */
-.container p {
-    margin: 0;
-}
-.container p > .recipe-header,
-.container p > .row {
-    display: block;
-    margin: 0;
-}
-.container p > .row {
-    margin-top: 1rem;
-}
-
-/* Ensure author cards center and don't get clipped */
-.card .card-body {
-    text-align: center;
-    white-space: normal;
-    overflow: visible;
-    padding-left: 0.75rem;
-    padding-right: 0.75rem;
-}
-
-/* Prevent flex children from overflowing their containers (fix clipped text) */
-.col {
-    min-width: 0;
-}
-
-/* Ensure card content isn't masked by overflow on ancestor elements */
-.card {
-    overflow: visible;
-}
-
-/* Size standalone images without letting them dominate the recipe page. */
-.container > div > p > img,
-.container > div > ol > li > p > img {
-    display: block;
-    margin: 0.6rem auto;
-    /* Constrain by both width and height while preserving aspect ratio. Use
-     the smaller of the container width and 720px as the max width so
-     images scale down on small screens but don't get enormous on desktop. */
-    width: auto;
-    max-width: min(720px, 100%);
-    max-height: 60vh; /* cap very tall images so they never dominate the viewport */
-    height: auto; /* preserve aspect ratio */
-    border-radius: 6px;
-    object-fit: contain;
-}
-
-/* Match individual step photos to one column of the two-photo recipe gallery. */
-.container > div > ol > li > p > img {
-    max-width: min(354px, 100%);
-}
-
-/* Consecutive Markdown images share one paragraph; render that paragraph as a responsive gallery. */
-.container > div > p:has(> img + img),
-.container > div > ol > li > p:has(> img + img) {
-    display: grid;
+  .card-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.75rem;
-    align-items: start;
-    margin: 0.6rem auto;
-    max-width: min(720px, 100%);
+  }
+
+  .recipe-heading {
+    flex-direction: column;
+  }
+
+  .recipe-facts {
+    flex: auto;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+    width: 100%;
+    padding: 0.6rem 0 0;
+    border: 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  .recipe-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .recipe-directions {
+    padding: 0;
+    border: 0;
+  }
 }
 
-.container > div > p:has(> img + img) > img,
-.container > div > ol > li > p:has(> img + img) > img {
-    display: block;
+@media (max-width: 30rem) {
+  .directory-grid, .recipe-sheet p:has(> img + img) {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  :root, :root[data-theme="dark"] {
+    --background: #fff;
+    --paper: #fff;
+    --panel: #f2f2f2;
+    --ink: #000;
+    --muted: #222;
+    --accent: #222;
+    --rule: #bbb;
+  }
+
+  .site-header, .site-footer, .skip-link {
+    display: none;
+  }
+
+  .page, .recipe-sheet {
     width: 100%;
     max-width: none;
-    max-height: 60vh;
-    height: auto;
-    margin: 0;
-    border-radius: 6px;
-    object-fit: contain;
-}
+    padding: 0;
+    border: 0;
+  }
 
-@media (max-width: 480px) {
-    /* Preserve legibility on narrow screens by stacking gallery images. */
-    .container > div > p:has(> img + img),
-    .container > div > ol > li > p:has(> img + img) {
-        grid-template-columns: 1fr;
-        max-width: 92vw;
-    }
+  .recipe-hero img {
+    max-height: 58mm;
+  }
 
-    /* On very narrow screens, give standalone images breathing room from the viewport edge. */
-    .container > div > p > img,
-    .container > div > ol > li > p > img {
-        max-width: 92vw;
-        max-height: 55vh;
-    }
+  .recipe-sheet h1 {
+    font-size: 36pt;
+  }
 
-    .container > div > p:has(> img + img) > img,
-    .container > div > ol > li > p:has(> img + img) > img {
-        max-width: none;
-    }
-}
+  .recipe-sheet :is(h2, h3, h4) {
+    break-after: avoid;
+  }
 
-/* Author metadata styling */
-.author {
-    font-size: 0.95rem;
-    margin-top: 0.25rem;
-}
-.author a {
-    color: inherit;
-    text-decoration: none;
-}
-
-/* Subtitle headings used in listing pages */
-.subtitle {
-    display: block;
-    font-weight: 700;
-    margin-top: 0.5rem;
-    margin-bottom: 0.5rem;
+  .recipe-sheet img {
+    break-inside: avoid;
+  }
 }

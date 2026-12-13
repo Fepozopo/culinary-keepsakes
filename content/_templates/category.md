@@ -1,5 +1,7 @@
+<div class="eyebrow page-kicker"><a href="/categories/">&larr; All categories</a></div>
+
 # {{ Category }} Recipes
 
-<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5em; margin-top: 2em; margin-bottom: 2em;">
+<div class="card-grid">
 {{ Category Recipes }}
 </div>

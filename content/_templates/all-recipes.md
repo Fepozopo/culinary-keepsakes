@@ -1,9 +1,9 @@
+<div class="eyebrow page-kicker">The recipe box</div>
+
 # All Recipes
 
-<div class="recipe-header">
-  <span class="subtitle">All Recipes (A-Z)</span>
-</div>
+Every recipe in the collection, from A to Z.
 
-<div class="row" style="margin-top:2em; margin-bottom:2em; gap:1.5em;">
+<div class="card-grid">
 {{ All Recipes }}
 </div>
