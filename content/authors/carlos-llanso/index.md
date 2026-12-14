@@ -1,9 +1,13 @@
+<div class="eyebrow page-kicker"><a href="/authors/">&larr; All authors</a></div>
+
 # Carlos Llanso's Recipes
 
-<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5em; margin-top: 2em; margin-bottom: 2em;">
-  <a href="/recipes/rum-and-coke/carlos-llanso/" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/rum-and-coke/carlos-llanso/card.webp" alt="Carlos’ Preferred Rum and Coke" loading="lazy" decoding="async" style="width: 100%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
-    <div style="margin-top: 0.5em; font-weight: bold;">Carlos’ Preferred Rum and Coke</div>
-    <div class="author">Carlos Llanso</div>
+<div class="card-grid">
+  <a class="recipe-card" href="/recipes/rum-and-coke/carlos-llanso/">
+    <img src="/images/rum-and-coke/carlos-llanso/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Carlos’ Preferred Rum and Coke</span>
+      <span class="card-detail">Carlos Llanso</span>
+    </div>
   </a>
 </div>

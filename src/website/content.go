@@ -92,7 +92,7 @@ func GenerateContentIndexes(contentDirPath string) error {
 	sortRecipesByTitle(alphabeticalRecipes)
 
 	homepage, err := renderContentTemplate(homeTemplate, map[string]string{
-		"{{ Recent Recipes }}": renderRecipeGridCards(recentRecipes),
+		"{{ Recent Recipes }}": renderRecipeCards(recentRecipes, false),
 	})
 	if err != nil {
 		return fmt.Errorf("failed to render homepage: %w", err)
@@ -102,7 +102,7 @@ func GenerateContentIndexes(contentDirPath string) error {
 	}
 
 	allRecipesPage, err := renderContentTemplate(allRecipesTemplate, map[string]string{
-		"{{ All Recipes }}": renderRecipeCatalogCards(alphabeticalRecipes),
+		"{{ All Recipes }}": renderRecipeCards(alphabeticalRecipes, true),
 	})
 	if err != nil {
 		return fmt.Errorf("failed to render all-recipes page: %w", err)
@@ -112,7 +112,7 @@ func GenerateContentIndexes(contentDirPath string) error {
 	}
 
 	authorsPage, err := renderContentTemplate(authorsTemplate, map[string]string{
-		"{{ Authors }}": renderAuthorCards(authors, recipesByAuthor),
+		"{{ Authors }}": renderDirectoryCards("authors", authors, recipesByAuthor),
 	})
 	if err != nil {
 		return fmt.Errorf("failed to render authors page: %w", err)
@@ -126,7 +126,7 @@ func GenerateContentIndexes(contentDirPath string) error {
 		sortRecipesByTitle(authorRecipes)
 		authorPage, err := renderContentTemplate(authorTemplate, map[string]string{
 			"{{ Author }}":         html.EscapeString(author),
-			"{{ Author Recipes }}": renderRecipeGridCards(authorRecipes),
+			"{{ Author Recipes }}": renderRecipeCards(authorRecipes, false),
 		})
 		if err != nil {
 			return fmt.Errorf("failed to render author page for %q: %w", author, err)
@@ -139,7 +139,7 @@ func GenerateContentIndexes(contentDirPath string) error {
 	}
 
 	categoriesPage, err := renderContentTemplate(categoriesTemplate, map[string]string{
-		"{{ Categories }}": renderCategoryCards(categories, recipesByCategory),
+		"{{ Categories }}": renderDirectoryCards("categories", categories, recipesByCategory),
 	})
 	if err != nil {
 		return fmt.Errorf("failed to render categories page: %w", err)
@@ -153,7 +153,7 @@ func GenerateContentIndexes(contentDirPath string) error {
 		sortRecipesByTitle(categoryRecipes)
 		categoryPage, err := renderContentTemplate(categoryTemplate, map[string]string{
 			"{{ Category }}":         html.EscapeString(category),
-			"{{ Category Recipes }}": renderRecipeGridCards(categoryRecipes),
+			"{{ Category Recipes }}": renderRecipeCards(categoryRecipes, false),
 		})
 		if err != nil {
 			return fmt.Errorf("failed to render category page for %q: %w", category, err)
@@ -478,71 +478,42 @@ func writeGeneratedContent(path, content string) error {
 	return nil
 }
 
-// renderRecipeGridCards returns lazily loaded recipe-thumbnail links for the homepage, author-page, and category-page grid layouts.
-func renderRecipeGridCards(recipes []Recipe) string {
+// renderRecipeCards returns linked recipe cards with lazy thumbnails in the supplied listing order.
+// On a searchable listing, it includes category names alongside the visible titles and authors.
+func renderRecipeCards(recipes []Recipe, searchable bool) string {
 	var cards strings.Builder
 	for _, recipe := range recipes {
-		fmt.Fprintf(&cards, `  <a href="%s" style="text-align: center; text-decoration: none; color: inherit;">
-    <img src="/images/%s" alt="%s" loading="lazy" decoding="async" style="width: 100%%; aspect-ratio: 1/1; object-fit: cover; max-width: 300px; margin: 0 auto; display: block; border-radius: 8px;" />
-    <div style="margin-top: 0.5em; font-weight: bold;">%s</div>
-    <div class="author">%s</div>
+		fmt.Fprintf(&cards, `  <a class="recipe-card" href="%s"`, html.EscapeString(recipe.URL))
+		if searchable {
+			fmt.Fprintf(&cards, ` data-categories="%s"`, html.EscapeString(strings.Join(recipe.Categories, " ")))
+		}
+		fmt.Fprintf(&cards, `>
+    <img src="/images/%s" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">%s</span>
+      <span class="card-detail">%s</span>
+    </div>
   </a>
-`, recipe.URL, html.EscapeString(recipe.CardImage), html.EscapeString(recipe.Title), html.EscapeString(recipe.Title), html.EscapeString(recipe.Author))
+`, html.EscapeString(recipe.CardImage), html.EscapeString(recipe.Title), html.EscapeString(recipe.Author))
 	}
 	return strings.TrimSuffix(cards.String(), "\n")
 }
 
-// renderRecipeCatalogCards returns lazily loaded recipe-thumbnail cards for the all-recipes catalog layout.
-func renderRecipeCatalogCards(recipes []Recipe) string {
+// renderDirectoryCards returns links under the directory route, in the supplied name order,
+// with the recipe count for each author or category in groups.
+func renderDirectoryCards(directory string, names []string, groups map[string][]Recipe) string {
 	var cards strings.Builder
-	for _, recipe := range recipes {
-		fmt.Fprintf(&cards, `  <div class="col col-4">
-    <a class="card card-link" href="%s">
-      <img src="/images/%s" alt="%s" loading="lazy" decoding="async">
-      <div class="card-body">
-        <div style="font-weight:bold;">%s</div>
-        <div class="author">%s</div>
-      </div>
-    </a>
-  </div>
-`, recipe.URL, html.EscapeString(recipe.CardImage), html.EscapeString(recipe.Title), html.EscapeString(recipe.Title), html.EscapeString(recipe.Author))
-	}
-	return strings.TrimSuffix(cards.String(), "\n")
-}
-
-// renderAuthorCards returns links in the supplied author order with counts from recipesByAuthor for the authors directory.
-func renderAuthorCards(authors []string, recipesByAuthor map[string][]Recipe) string {
-	var cards strings.Builder
-	for _, author := range authors {
-		recipeCount := len(recipesByAuthor[author])
+	for _, name := range names {
+		count := len(groups[name])
 		label := "recipes"
-		if recipeCount == 1 {
+		if count == 1 {
 			label = "recipe"
 		}
-		fmt.Fprintf(&cards, "  <div class=\"col col-4\"><a class=\"card card-link\" href=\"/authors/%s/\"><div class=\"card-body\">%s (%d %s)</div></a></div>\n", normalizeSlug(author), html.EscapeString(author), recipeCount, label)
+		fmt.Fprintf(&cards, `  <a class="directory-card" href="/%s/%s/">
+    <span class="card-title">%s</span>
+    <span class="card-detail">%d %s</span>
+  </a>
+`, directory, normalizeSlug(name), html.EscapeString(name), count, label)
 	}
 	return strings.TrimSuffix(cards.String(), "\n")
-}
-
-// renderCategoryCards returns alphabetically ordered category links with their recipe counts for the categories directory.
-func renderCategoryCards(categories []string, recipesByCategory map[string][]Recipe) string {
-	var cards strings.Builder
-	for _, category := range categories {
-		recipeCount := len(recipesByCategory[category])
-		label := "recipes"
-		if recipeCount == 1 {
-			label = "recipe"
-		}
-		fmt.Fprintf(&cards, "  <div class=\"col col-4\"><a class=\"card card-link\" href=\"/categories/%s/\"><div class=\"card-body\">%s (%d %s)</div></a></div>\n", normalizeSlug(category), html.EscapeString(category), recipeCount, label)
-	}
-	return strings.TrimSuffix(cards.String(), "\n")
-}
-
-// stripFrontMatter removes an optional metadata block before Markdown rendering while preserving documents without metadata.
-func stripFrontMatter(markdown string) (string, error) {
-	_, body, err := parseFrontMatter(markdown)
-	if err != nil {
-		return "", err
-	}
-	return body, nil
 }

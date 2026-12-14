@@ -64,7 +64,110 @@ func TestExtractTitleWithWhitespace(t *testing.T) {
 	}
 }
 
-// TestGenerateContentIndexesBuildsMetadataDrivenListings verifies generated pages use recipe metadata, including per-author recipe counts and singular/plural labels.
+// TestGeneratePagesRecursiveRendersRecipeSheet verifies Markdown sections populate the recipe layout
+// without losing bylines, step photos, or a secondary recipe, and that ordinary pages keep their layout.
+func TestGeneratePagesRecursiveRendersRecipeSheet(t *testing.T) {
+	root := t.TempDir()
+	content := filepath.Join(root, "content")
+	dest := filepath.Join(root, "docs")
+	template := filepath.Join(root, "template.html")
+	writeWebsiteTestFile(t, template, `<title>{{ Title }}</title><main>{{ Content }}</main>`)
+	writeWebsiteTestFile(t, filepath.Join(content, "recipes", "apple", "alice", "index.md"), `---
+title: Apple Tart
+author: Alice Example
+image: apple/alice/hero.webp
+total_time: 20 minutes
+---
+
+# Apple Tart
+
+#### [Alice Example](/authors/alice-example/)
+
+![A sliced tart](/images/apple/alice/hero.webp)
+
+### Description
+
+Thinly sliced **apples** on pastry.
+
+### Yield
+
+Makes 1 tart.
+
+### Ingredients
+
+#### Filling
+
+- 2 apples
+
+### Instructions
+
+1. Slice the apples.
+
+![Slicing the apples](/images/apple/alice/step-01.webp)
+
+2. Bake the tart.
+
+## Optional glaze
+
+### Ingredients
+
+- 1 tablespoon jam
+
+### Directions
+
+1. Brush the warm tart.
+`)
+	writeWebsiteTestFile(t, filepath.Join(content, "recipes", "spice", "alice", "index.md"), `---
+image: spice/alice/hero.webp
+---
+
+# Spice Blend
+
+![A jar of spices](/images/spice/alice/hero.webp)
+
+### Ingredients
+
+- Cinnamon
+`)
+	writeWebsiteTestFile(t, filepath.Join(content, "contact", "index.md"), "# Contact\n\n<div class=\"intro\">Say hello.</div>\n")
+
+	if err := GeneratePagesRecursive(content, template, dest, "/cookbook/"); err != nil {
+		t.Fatal(err)
+	}
+
+	page := readWebsiteTestFile(t, filepath.Join(dest, "recipes", "apple", "alice", "index.html"))
+	for _, expected := range []string{
+		`<article class="recipe-sheet">`,
+		`href="/cookbook/authors/alice-example/">Alice Example</a>`,
+		`Thinly sliced <b>apples</b> on pastry.`,
+		`Makes 1 tart.`,
+		`20 minutes`,
+		`<figure class="recipe-hero"><img alt="A sliced tart" src="/cookbook/images/apple/alice/hero.webp"`,
+		`<section class="recipe-ingredients"><h2>Ingredients</h2><h3>Filling</h3><ul><li>2 apples</li></ul></section>`,
+		`<section class="recipe-directions"><h2>Directions</h2><ol><li>Slice the apples.<p><img alt="Slicing the apples" src="/cookbook/images/apple/alice/step-01.webp" /></p></li><li>Bake the tart.</li></ol></section>`,
+		`<h2>Optional glaze</h2><h3>Ingredients</h3><ul><li>1 tablespoon jam</li></ul><h3>Directions</h3><ol><li>Brush the warm tart.</li></ol>`,
+	} {
+		if !strings.Contains(page, expected) {
+			t.Errorf("recipe page missing %q in:\n%s", expected, page)
+		}
+	}
+	if strings.Count(page, "hero.webp") != 1 || strings.Contains(page, "total_time:") {
+		t.Errorf("recipe must render its hero once and hide raw metadata:\n%s", page)
+	}
+
+	spice := readWebsiteTestFile(t, filepath.Join(dest, "recipes", "spice", "alice", "index.html"))
+	if !strings.Contains(spice, "<li>Cinnamon</li>") || strings.Contains(spice, "recipe-directions") || strings.Contains(spice, "recipe-facts") {
+		t.Errorf("ingredients-only recipes must not show empty directions or facts:\n%s", spice)
+	}
+
+	contact := readWebsiteTestFile(t, filepath.Join(dest, "contact", "index.html"))
+	if strings.Contains(contact, "recipe-sheet") || strings.Contains(contact, "<p><div") || !strings.Contains(contact, "Say hello.") {
+		t.Errorf("ordinary page must render HTML blocks without the recipe layout or paragraph wrapping:\n%s", contact)
+	}
+}
+
+// TestGenerateContentIndexesBuildsMetadataDrivenListings verifies generated pages use recipe metadata,
+// including search categories, per-author recipe counts, and singular/plural labels.
 func TestGenerateContentIndexesBuildsMetadataDrivenListings(t *testing.T) {
 	rootDir := t.TempDir()
 	contentDir := filepath.Join(rootDir, "content")
@@ -85,7 +188,7 @@ title: Apple Pie
 author: Alice Example
 date_added: 2025-01-10
 image: apple/alice/hero.webp
-categories: [Breakfast, Vegetarian]
+categories: [Breakfast, Vegetarian, Baker's Picks & More]
 ---
 
 # Apple Pie
@@ -132,12 +235,24 @@ image: banana/zed/hero.webp
 	if strings.Index(allRecipes, "Apple Pie") > strings.Index(allRecipes, "Zucchini Bread") {
 		t.Error("all recipes are not ordered alphabetically")
 	}
+	for _, expected := range []string{
+		`href="/recipes/apple/alice/" data-categories="Breakfast Vegetarian Baker&#39;s Picks &amp; More"`,
+		`href="/recipes/zucchini/zed/" data-categories="Dessert Vegetarian"`,
+		`href="/recipes/banana/zed/" data-categories=""`,
+	} {
+		if !strings.Contains(allRecipes, expected) {
+			t.Errorf("generated recipe list is missing searchable card %q", expected)
+		}
+	}
 
 	authors := readWebsiteTestFile(t, filepath.Join(contentDir, "authors", "index.md"))
 	if strings.Index(authors, "Alice Example") > strings.Index(authors, "Zed Example") {
 		t.Error("authors are not ordered alphabetically")
 	}
-	for _, expected := range []string{"Alice Example (1 recipe)</div>", "Zed Example (2 recipes)</div>"} {
+	for _, expected := range []string{
+		"Alice Example</span>\n    <span class=\"card-detail\">1 recipe</span>",
+		"Zed Example</span>\n    <span class=\"card-detail\">2 recipes</span>",
+	} {
 		if !strings.Contains(authors, expected) {
 			t.Errorf("expected authors page to contain %q, got:\n%s", expected, authors)
 		}
@@ -152,7 +267,7 @@ image: banana/zed/hero.webp
 	if strings.Index(categories, "Breakfast") > strings.Index(categories, "Dessert") || strings.Index(categories, "Dessert") > strings.Index(categories, "Vegetarian") {
 		t.Error("categories are not ordered alphabetically")
 	}
-	if !strings.Contains(categories, "Vegetarian (2 recipes)") {
+	if !strings.Contains(categories, "Vegetarian</span>\n    <span class=\"card-detail\">2 recipes</span>") {
 		t.Error("categories page does not show the recipe count")
 	}
 

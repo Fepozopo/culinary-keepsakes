@@ -100,10 +100,9 @@ func ExtractTitle(markdown string) (string, error) {
 	return "", errors.New("no h1 header found")
 }
 
-// GeneratePage generates an HTML page from a Markdown file using a template.
-// It removes optional recipe metadata before converting Markdown, writes the rendered page to destPath,
-// and prefixes root-relative links with basepath.
-func GeneratePage(fromPath, templatePath, destPath, basepath string) error {
+// GeneratePage renders Markdown from fromPath with the template at templatePath and writes it to destPath.
+// It applies the cookbook layout when isRecipe is true and prefixes root-relative links with basepath.
+func GeneratePage(fromPath, templatePath, destPath, basepath string, isRecipe bool) error {
 	// Print a message to indicate that the page is being generated
 	fmt.Printf("Generating page: %s -> %s using template: %s\n", fromPath, destPath, templatePath)
 
@@ -113,8 +112,7 @@ func GeneratePage(fromPath, templatePath, destPath, basepath string) error {
 		return fmt.Errorf("failed to read markdown file: %w", err)
 	}
 
-	// Metadata drives listing generation but must not become visible recipe-page content.
-	contentMarkdown, err := stripFrontMatter(string(markdown))
+	metadata, contentMarkdown, err := parseFrontMatter(string(markdown))
 	if err != nil {
 		return fmt.Errorf("failed to parse markdown metadata: %w", err)
 	}
@@ -125,9 +123,11 @@ func GeneratePage(fromPath, templatePath, destPath, basepath string) error {
 		return fmt.Errorf("failed to read template file: %w", err)
 	}
 
-	// Convert the Markdown body to an HTML string.
-	htmlNode := blocks.MarkdownToHTMLNode(contentMarkdown)
-	html, err := htmlNode.ToHTML()
+	document := blocks.MarkdownToHTMLNode(contentMarkdown)
+	if isRecipe {
+		document = layoutRecipe(document, metadata)
+	}
+	html, err := document.ToHTML()
 	if err != nil {
 		return fmt.Errorf("failed to convert markdown to HTML: %w", err)
 	}
@@ -193,7 +193,8 @@ func GeneratePagesRecursive(contentDirPath, templatePath, destDirPath, basepath 
 				return err
 			}
 			outputFile := filepath.Join(destDirPath, strings.TrimSuffix(relPath, ".md")+".html")
-			return GeneratePage(path, templatePath, outputFile, basepath)
+			isRecipe := strings.HasPrefix(filepath.ToSlash(relPath), "recipes/")
+			return GeneratePage(path, templatePath, outputFile, basepath, isRecipe)
 		}
 
 		// Process html files

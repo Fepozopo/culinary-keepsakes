@@ -1,20 +1,56 @@
+<div class="eyebrow page-kicker">The recipe box</div>
+
 # Categories
 
-<div class="recipe-header">
-  <span class="subtitle">Categories (A-Z)</span>
-</div>
+Browse the collection by what you feel like making.
 
-<div class="row" style="margin-top:2em; gap:1rem;">
-  <div class="col col-4"><a class="card card-link" href="/categories/baked-good/"><div class="card-body">Baked Good (13 recipes)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/categories/cocktail/"><div class="card-body">Cocktail (16 recipes)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/categories/coffee/"><div class="card-body">Coffee (13 recipes)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/categories/condiment/"><div class="card-body">Condiment (1 recipe)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/categories/dessert/"><div class="card-body">Dessert (11 recipes)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/categories/greek/"><div class="card-body">Greek (2 recipes)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/categories/holiday/"><div class="card-body">Holiday (14 recipes)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/categories/main-dish/"><div class="card-body">Main Dish (2 recipes)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/categories/mexican/"><div class="card-body">Mexican (1 recipe)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/categories/non-alcoholic-drink/"><div class="card-body">Non-Alcoholic Drink (11 recipes)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/categories/scottish/"><div class="card-body">Scottish (5 recipes)</div></a></div>
-  <div class="col col-4"><a class="card card-link" href="/categories/side-dish/"><div class="card-body">Side Dish (1 recipe)</div></a></div>
+<div class="card-grid directory-grid">
+  <a class="directory-card" href="/categories/baked-good/">
+    <span class="card-title">Baked Good</span>
+    <span class="card-detail">13 recipes</span>
+  </a>
+  <a class="directory-card" href="/categories/cocktail/">
+    <span class="card-title">Cocktail</span>
+    <span class="card-detail">16 recipes</span>
+  </a>
+  <a class="directory-card" href="/categories/coffee/">
+    <span class="card-title">Coffee</span>
+    <span class="card-detail">13 recipes</span>
+  </a>
+  <a class="directory-card" href="/categories/condiment/">
+    <span class="card-title">Condiment</span>
+    <span class="card-detail">1 recipe</span>
+  </a>
+  <a class="directory-card" href="/categories/dessert/">
+    <span class="card-title">Dessert</span>
+    <span class="card-detail">11 recipes</span>
+  </a>
+  <a class="directory-card" href="/categories/greek/">
+    <span class="card-title">Greek</span>
+    <span class="card-detail">2 recipes</span>
+  </a>
+  <a class="directory-card" href="/categories/holiday/">
+    <span class="card-title">Holiday</span>
+    <span class="card-detail">14 recipes</span>
+  </a>
+  <a class="directory-card" href="/categories/main-dish/">
+    <span class="card-title">Main Dish</span>
+    <span class="card-detail">2 recipes</span>
+  </a>
+  <a class="directory-card" href="/categories/mexican/">
+    <span class="card-title">Mexican</span>
+    <span class="card-detail">1 recipe</span>
+  </a>
+  <a class="directory-card" href="/categories/non-alcoholic-drink/">
+    <span class="card-title">Non-Alcoholic Drink</span>
+    <span class="card-detail">11 recipes</span>
+  </a>
+  <a class="directory-card" href="/categories/scottish/">
+    <span class="card-title">Scottish</span>
+    <span class="card-detail">5 recipes</span>
+  </a>
+  <a class="directory-card" href="/categories/side-dish/">
+    <span class="card-title">Side Dish</span>
+    <span class="card-detail">1 recipe</span>
+  </a>
 </div>

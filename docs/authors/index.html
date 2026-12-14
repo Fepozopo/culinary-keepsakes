@@ -1,52 +1,90 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Authors</title>
-  <link rel="stylesheet" href="/oat.css">
   <link rel="stylesheet" href="/site.css">
-</head>
-<body data-sidebar-layout>
-  <nav data-topnav>
-    <button data-sidebar-toggle aria-label="Toggle sidebar" class="btn">☰</button>
-    <a href="/" class="brand" style="margin-left:0.5rem; font-weight:700;">Culinary Keepsakes</a>
-    <div style="flex:1"></div>
-    <button id="theme-toggle" class="btn" aria-label="Toggle theme">Theme</button>
-  </nav>
-
-  <aside data-sidebar>
-    <nav>
-      <a href="/">Home</a>
-      <a href="/all-recipes/">All Recipes</a>
-      <a href="/authors/">Authors</a>
-      <a href="/categories/">Categories</a>
-      <a href="/contact/">Contact</a>
-    </nav>
-  </aside>
-
-  <main class="wrap">
-    <div class="container">
-      <div><h1>Authors</h1><p><div class="recipe-header">
-<span class="subtitle">Authors (A-Z)</span>
-</div></p><p><div class="row" style="margin-top:2em; gap:1rem;">
-<div class="col col-4"><a class="card card-link" href="/authors/aaron-franklin/"><div class="card-body">Aaron Franklin (1 recipe)</div></a></div>
-<div class="col col-4"><a class="card card-link" href="/authors/aunt-lou/"><div class="card-body">Aunt Lou (1 recipe)</div></a></div>
-<div class="col col-4"><a class="card card-link" href="/authors/carlos-llanso/"><div class="card-body">Carlos Llanso (1 recipe)</div></a></div>
-<div class="col col-4"><a class="card card-link" href="/authors/grandma-navin/"><div class="card-body">Grandma Navin (1 recipe)</div></a></div>
-<div class="col col-4"><a class="card card-link" href="/authors/jean-navin/"><div class="card-body">Jean Navin (5 recipes)</div></a></div>
-<div class="col col-4"><a class="card card-link" href="/authors/melissa-navin/"><div class="card-body">Melissa Navin (1 recipe)</div></a></div>
-<div class="col col-4"><a class="card card-link" href="/authors/natalie-koive-dillon/"><div class="card-body">Natalie Koive (Dillon) (3 recipes)</div></a></div>
-<div class="col col-4"><a class="card card-link" href="/authors/peets-coffee/"><div class="card-body">Peet&#39;s Coffee (14 recipes)</div></a></div>
-<div class="col col-4"><a class="card card-link" href="/authors/pernilla-stryker/"><div class="card-body">Pernilla Stryker (1 recipe)</div></a></div>
-<div class="col col-4"><a class="card card-link" href="/authors/renee-duprey/"><div class="card-body">Renee DuPrey (4 recipes)</div></a></div>
-<div class="col col-4"><a class="card card-link" href="/authors/sassenach-spirits/"><div class="card-body">Sassenach Spirits (16 recipes)</div></a></div>
-<div class="col col-4"><a class="card card-link" href="/authors/sherri-hanke/"><div class="card-body">Sherri Hanke (1 recipe)</div></a></div>
-</div></p></div>
-    </div>
-  </main>
-
-  <script src="/oat.js" defer></script>
   <script src="/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-bar">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 6c-2.6-2-6-2.4-9-1.5v14c3-.9 6.4-.5 9 1.5 2.6-2 6-2.4 9-1.5v-14c-3-.9-6.4-.5-9 1.5Zm0 0v14M6 9c1.1-.1 2 .1 3 .5M15 9.5c1-.4 1.9-.6 3-.5"/>
+        </svg>
+        Culinary Keepsakes
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/all-recipes/">Search</a>
+        <a href="/categories/">Categories</a>
+        <a href="/authors/">Authors</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.8 14.2A9 9 0 0 1 9.8 3.2 9 9 0 1 0 20.8 14.2Z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main id="main" class="page" tabindex="-1">
+    <div><div class="eyebrow page-kicker">The recipe box</div><h1>Authors</h1><p>Browse recipes by the people and places they came from.</p><div class="card-grid directory-grid">
+<a class="directory-card" href="/authors/aaron-franklin/">
+<span class="card-title">Aaron Franklin</span>
+<span class="card-detail">1 recipe</span>
+</a>
+<a class="directory-card" href="/authors/aunt-lou/">
+<span class="card-title">Aunt Lou</span>
+<span class="card-detail">1 recipe</span>
+</a>
+<a class="directory-card" href="/authors/carlos-llanso/">
+<span class="card-title">Carlos Llanso</span>
+<span class="card-detail">1 recipe</span>
+</a>
+<a class="directory-card" href="/authors/grandma-navin/">
+<span class="card-title">Grandma Navin</span>
+<span class="card-detail">1 recipe</span>
+</a>
+<a class="directory-card" href="/authors/jean-navin/">
+<span class="card-title">Jean Navin</span>
+<span class="card-detail">5 recipes</span>
+</a>
+<a class="directory-card" href="/authors/melissa-navin/">
+<span class="card-title">Melissa Navin</span>
+<span class="card-detail">1 recipe</span>
+</a>
+<a class="directory-card" href="/authors/natalie-koive-dillon/">
+<span class="card-title">Natalie Koive (Dillon)</span>
+<span class="card-detail">3 recipes</span>
+</a>
+<a class="directory-card" href="/authors/peets-coffee/">
+<span class="card-title">Peet&#39;s Coffee</span>
+<span class="card-detail">14 recipes</span>
+</a>
+<a class="directory-card" href="/authors/pernilla-stryker/">
+<span class="card-title">Pernilla Stryker</span>
+<span class="card-detail">1 recipe</span>
+</a>
+<a class="directory-card" href="/authors/renee-duprey/">
+<span class="card-title">Renee DuPrey</span>
+<span class="card-detail">4 recipes</span>
+</a>
+<a class="directory-card" href="/authors/sassenach-spirits/">
+<span class="card-title">Sassenach Spirits</span>
+<span class="card-detail">16 recipes</span>
+</a>
+<a class="directory-card" href="/authors/sherri-hanke/">
+<span class="card-title">Sherri Hanke</span>
+<span class="card-detail">1 recipe</span>
+</a>
+</div></div>
+  </main>
+  <footer class="site-footer">
+    <span>Culinary Keepsakes</span>
+    <a href="/all-recipes/">Back to the recipe box <span aria-hidden="true">&rarr;</span></a>
+  </footer>
 </body>
 </html>

@@ -1,37 +1,41 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Bestie</title>
-  <link rel="stylesheet" href="/oat.css">
   <link rel="stylesheet" href="/site.css">
-</head>
-<body data-sidebar-layout>
-  <nav data-topnav>
-    <button data-sidebar-toggle aria-label="Toggle sidebar" class="btn">☰</button>
-    <a href="/" class="brand" style="margin-left:0.5rem; font-weight:700;">Culinary Keepsakes</a>
-    <div style="flex:1"></div>
-    <button id="theme-toggle" class="btn" aria-label="Toggle theme">Theme</button>
-  </nav>
-
-  <aside data-sidebar>
-    <nav>
-      <a href="/">Home</a>
-      <a href="/all-recipes/">All Recipes</a>
-      <a href="/authors/">Authors</a>
-      <a href="/categories/">Categories</a>
-      <a href="/contact/">Contact</a>
-    </nav>
-  </aside>
-
-  <main class="wrap">
-    <div class="container">
-      <div><h1>The Bestie</h1><h4><a href="/authors/peets-coffee/">Peet's Coffee</a></h4><p><img alt="The Bestie blood orange and chai drink" src="/images/the-bestie/peets-coffee/hero.webp" /></p><h3>Description</h3><p>Blood orange purée and orange bitters brighten a mug of spiced chai. For a crowd, multiply the recipe and serve it warm from a pot.</p><h3>Ingredients</h3><h4>For the Chai Concentrate</h4><ul><li>2 Mighty Leaf Masala Chai tea bags</li><li>1 cup just-boiled water</li><li>1–2 tablespoons honey or simple syrup</li></ul><h4>For the Drink</h4><ul><li>1 ounce blood orange purée</li><li>5 ounces chai concentrate</li><li>10 ounces hot water</li><li>2 dashes orange bitters</li></ul><h3>Instructions</h3><ol><li>Steep the tea bags in the just-boiled water for 5 minutes. Remove the bags and stir in the honey or simple syrup.</li><li>Put the blood orange purée and 5 ounces of the chai concentrate in a mug. Add the hot water and stir.</li><li>Finish with the orange bitters.</li></ol><h3>Notes</h3><p>The chai concentrate can be made ahead. For a fully alcohol-free drink, use alcohol-free orange bitters.</p></div>
-    </div>
-  </main>
-
-  <script src="/oat.js" defer></script>
   <script src="/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="site-bar">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 6c-2.6-2-6-2.4-9-1.5v14c3-.9 6.4-.5 9 1.5 2.6-2 6-2.4 9-1.5v-14c-3-.9-6.4-.5-9 1.5Zm0 0v14M6 9c1.1-.1 2 .1 3 .5M15 9.5c1-.4 1.9-.6 3-.5"/>
+        </svg>
+        Culinary Keepsakes
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="/all-recipes/">Search</a>
+        <a href="/categories/">Categories</a>
+        <a href="/authors/">Authors</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.8 14.2A9 9 0 0 1 9.8 3.2 9 9 0 1 0 20.8 14.2Z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main id="main" class="page" tabindex="-1">
+    <article class="recipe-sheet"><header class="recipe-heading"><div class="recipe-lead"><h1>The Bestie</h1><p class="recipe-byline"><a href="/authors/peets-coffee/">Peet's Coffee</a></p><div class="recipe-description"><p>Blood orange purée and orange bitters brighten a mug of spiced chai. For a crowd, multiply the recipe and serve it warm from a pot.</p></div></div></header><figure class="recipe-hero"><img alt="The Bestie blood orange and chai drink" src="/images/the-bestie/peets-coffee/hero.webp" /></figure><div class="recipe-columns"><section class="recipe-ingredients"><h2>Ingredients</h2><h3>For the Chai Concentrate</h3><ul><li>2 Mighty Leaf Masala Chai tea bags</li><li>1 cup just-boiled water</li><li>1–2 tablespoons honey or simple syrup</li></ul><h3>For the Drink</h3><ul><li>1 ounce blood orange purée</li><li>5 ounces chai concentrate</li><li>10 ounces hot water</li><li>2 dashes orange bitters</li></ul></section><section class="recipe-directions"><h2>Directions</h2><ol><li>Steep the tea bags in the just-boiled water for 5 minutes. Remove the bags and stir in the honey or simple syrup.</li><li>Put the blood orange purée and 5 ounces of the chai concentrate in a mug. Add the hot water and stir.</li><li>Finish with the orange bitters.</li></ol></section></div><div class="recipe-notes"><h2>Notes</h2><p>The chai concentrate can be made ahead. For a fully alcohol-free drink, use alcohol-free orange bitters.</p></div></article>
+  </main>
+  <footer class="site-footer">
+    <span>Culinary Keepsakes</span>
+    <a href="/all-recipes/">Back to the recipe box <span aria-hidden="true">&rarr;</span></a>
+  </footer>
 </body>
 </html>
