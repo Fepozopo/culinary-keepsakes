@@ -92,7 +92,7 @@ func GenerateContentIndexes(contentDirPath string) error {
 	sortRecipesByTitle(alphabeticalRecipes)
 
 	homepage, err := renderContentTemplate(homeTemplate, map[string]string{
-		"{{ Recent Recipes }}": renderRecipeCards(recentRecipes),
+		"{{ Recent Recipes }}": renderRecipeCards(recentRecipes, false),
 	})
 	if err != nil {
 		return fmt.Errorf("failed to render homepage: %w", err)
@@ -102,7 +102,7 @@ func GenerateContentIndexes(contentDirPath string) error {
 	}
 
 	allRecipesPage, err := renderContentTemplate(allRecipesTemplate, map[string]string{
-		"{{ All Recipes }}": renderRecipeCards(alphabeticalRecipes),
+		"{{ All Recipes }}": renderRecipeCards(alphabeticalRecipes, true),
 	})
 	if err != nil {
 		return fmt.Errorf("failed to render all-recipes page: %w", err)
@@ -126,7 +126,7 @@ func GenerateContentIndexes(contentDirPath string) error {
 		sortRecipesByTitle(authorRecipes)
 		authorPage, err := renderContentTemplate(authorTemplate, map[string]string{
 			"{{ Author }}":         html.EscapeString(author),
-			"{{ Author Recipes }}": renderRecipeCards(authorRecipes),
+			"{{ Author Recipes }}": renderRecipeCards(authorRecipes, false),
 		})
 		if err != nil {
 			return fmt.Errorf("failed to render author page for %q: %w", author, err)
@@ -153,7 +153,7 @@ func GenerateContentIndexes(contentDirPath string) error {
 		sortRecipesByTitle(categoryRecipes)
 		categoryPage, err := renderContentTemplate(categoryTemplate, map[string]string{
 			"{{ Category }}":         html.EscapeString(category),
-			"{{ Category Recipes }}": renderRecipeCards(categoryRecipes),
+			"{{ Category Recipes }}": renderRecipeCards(categoryRecipes, false),
 		})
 		if err != nil {
 			return fmt.Errorf("failed to render category page for %q: %w", category, err)
@@ -479,17 +479,22 @@ func writeGeneratedContent(path, content string) error {
 }
 
 // renderRecipeCards returns linked recipe cards with lazy thumbnails in the supplied listing order.
-func renderRecipeCards(recipes []Recipe) string {
+// On a searchable listing, it includes category names alongside the visible titles and authors.
+func renderRecipeCards(recipes []Recipe, searchable bool) string {
 	var cards strings.Builder
 	for _, recipe := range recipes {
-		fmt.Fprintf(&cards, `  <a class="recipe-card" href="%s">
+		fmt.Fprintf(&cards, `  <a class="recipe-card" href="%s"`, html.EscapeString(recipe.URL))
+		if searchable {
+			fmt.Fprintf(&cards, ` data-categories="%s"`, html.EscapeString(strings.Join(recipe.Categories, " ")))
+		}
+		fmt.Fprintf(&cards, `>
     <img src="/images/%s" alt="" loading="lazy" decoding="async">
     <div class="card-copy">
       <span class="card-title">%s</span>
       <span class="card-detail">%s</span>
     </div>
   </a>
-`, html.EscapeString(recipe.URL), html.EscapeString(recipe.CardImage), html.EscapeString(recipe.Title), html.EscapeString(recipe.Author))
+`, html.EscapeString(recipe.CardImage), html.EscapeString(recipe.Title), html.EscapeString(recipe.Author))
 	}
 	return strings.TrimSuffix(cards.String(), "\n")
 }

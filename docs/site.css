@@ -270,6 +270,38 @@ a:hover {
   font-size: 0.95rem;
 }
 
+/* The search field is only shown when its client-side filter is active. */
+.recipe-search {
+  max-width: 30rem;
+  margin-top: 1.5rem;
+}
+
+.recipe-search label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 700;
+}
+
+.recipe-search input {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid var(--muted);
+  border-radius: 0.65rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.4 var(--label);
+}
+
+.recipe-search input::placeholder, .recipe-search p {
+  color: var(--muted);
+}
+
+.recipe-search p {
+  margin-top: 0.45rem;
+  font-size: 0.9rem;
+}
+
 .card-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

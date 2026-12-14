@@ -166,7 +166,8 @@ image: spice/alice/hero.webp
 	}
 }
 
-// TestGenerateContentIndexesBuildsMetadataDrivenListings verifies generated pages use recipe metadata, including per-author recipe counts and singular/plural labels.
+// TestGenerateContentIndexesBuildsMetadataDrivenListings verifies generated pages use recipe metadata,
+// including search categories, per-author recipe counts, and singular/plural labels.
 func TestGenerateContentIndexesBuildsMetadataDrivenListings(t *testing.T) {
 	rootDir := t.TempDir()
 	contentDir := filepath.Join(rootDir, "content")
@@ -187,7 +188,7 @@ title: Apple Pie
 author: Alice Example
 date_added: 2025-01-10
 image: apple/alice/hero.webp
-categories: [Breakfast, Vegetarian]
+categories: [Breakfast, Vegetarian, Baker's Picks & More]
 ---
 
 # Apple Pie
@@ -233,6 +234,15 @@ image: banana/zed/hero.webp
 	allRecipes := readWebsiteTestFile(t, filepath.Join(contentDir, "all-recipes", "index.md"))
 	if strings.Index(allRecipes, "Apple Pie") > strings.Index(allRecipes, "Zucchini Bread") {
 		t.Error("all recipes are not ordered alphabetically")
+	}
+	for _, expected := range []string{
+		`href="/recipes/apple/alice/" data-categories="Breakfast Vegetarian Baker&#39;s Picks &amp; More"`,
+		`href="/recipes/zucchini/zed/" data-categories="Dessert Vegetarian"`,
+		`href="/recipes/banana/zed/" data-categories=""`,
+	} {
+		if !strings.Contains(allRecipes, expected) {
+			t.Errorf("generated recipe list is missing searchable card %q", expected)
+		}
 	}
 
 	authors := readWebsiteTestFile(t, filepath.Join(contentDir, "authors", "index.md"))
