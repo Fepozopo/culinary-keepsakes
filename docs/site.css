@@ -423,17 +423,13 @@ a:hover {
 
 .recipe-hero {
   margin-bottom: var(--sheet-gap);
-  overflow: hidden;
-  border-radius: var(--radius);
-  background: var(--panel);
 }
 
 .recipe-hero img {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  /* Plates and glassware tend to sit below center in the portrait originals. */
-  object-position: center 61%;
+  /* Cap tall photos without cropping; round the photo, not the space around it. */
+  max-height: 32rem;
+  margin-inline: auto;
+  border-radius: var(--radius);
 }
 
 .recipe-columns {
