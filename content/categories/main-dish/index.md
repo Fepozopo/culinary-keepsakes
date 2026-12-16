@@ -3,6 +3,13 @@
 # Main Dish Recipes
 
 <div class="card-grid">
+  <a class="recipe-card" href="/recipes/chanterelle_quiche/cathy_gibbs/">
+    <img src="/images/chanterelle_quiche/cathy_gibbs/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Appalachian Forager’s Chanterelle Quiche</span>
+      <span class="card-detail">Cathy Gibbs</span>
+    </div>
+  </a>
   <a class="recipe-card" href="/recipes/chicken-enchilada/melissa-navin/">
     <img src="/images/chicken-enchilada/melissa-navin/card.webp" alt="" loading="lazy" decoding="async">
     <div class="card-copy">

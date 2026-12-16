@@ -39,7 +39,7 @@ Browse the collection by what you feel like making.
   </a>
   <a class="directory-card" href="/categories/main-dish/">
     <span class="card-title">Main Dish</span>
-    <span class="card-detail">2 recipes</span>
+    <span class="card-detail">3 recipes</span>
   </a>
   <a class="directory-card" href="/categories/mexican/">
     <span class="card-title">Mexican</span>

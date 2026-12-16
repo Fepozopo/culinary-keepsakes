@@ -17,6 +17,13 @@
     <a href="/all-recipes/">View all recipes <span aria-hidden="true">&rarr;</span></a>
   </div>
   <div class="card-grid">
+  <a class="recipe-card" href="/recipes/chanterelle_quiche/cathy_gibbs/">
+    <img src="/images/chanterelle_quiche/cathy_gibbs/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Appalachian Forager’s Chanterelle Quiche</span>
+      <span class="card-detail">Cathy Gibbs</span>
+    </div>
+  </a>
   <a class="recipe-card" href="/recipes/seasoned_pretzels/melissa_navin/">
     <img src="/images/seasoned_pretzels/melissa_navin/card.webp" alt="" loading="lazy" decoding="async">
     <div class="card-copy">
@@ -49,13 +56,6 @@
     <img src="/images/dark-chocolate-cherry-mocha/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
     <div class="card-copy">
       <span class="card-title">Dark Chocolate Cherry Mocha</span>
-      <span class="card-detail">Peet&#39;s Coffee</span>
-    </div>
-  </a>
-  <a class="recipe-card" href="/recipes/ginger-spritz-mocktail/peets-coffee/">
-    <img src="/images/ginger-spritz-mocktail/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
-    <div class="card-copy">
-      <span class="card-title">Ginger Spritz Mocktail</span>
       <span class="card-detail">Peet&#39;s Coffee</span>
     </div>
   </a>

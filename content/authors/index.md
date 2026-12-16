@@ -17,6 +17,10 @@ Browse recipes by the people and places they came from.
     <span class="card-title">Carlos Llanso</span>
     <span class="card-detail">1 recipe</span>
   </a>
+  <a class="directory-card" href="/authors/cathy-gibbs/">
+    <span class="card-title">Cathy Gibbs</span>
+    <span class="card-detail">1 recipe</span>
+  </a>
   <a class="directory-card" href="/authors/grandma-navin/">
     <span class="card-title">Grandma Navin</span>
     <span class="card-detail">1 recipe</span>

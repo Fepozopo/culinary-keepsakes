@@ -11,6 +11,13 @@ Every recipe in the collection, from A to Z.
 </div>
 
 <div id="recipe-results" class="card-grid">
+  <a class="recipe-card" href="/recipes/chanterelle_quiche/cathy_gibbs/" data-categories="Main Dish">
+    <img src="/images/chanterelle_quiche/cathy_gibbs/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Appalachian Forager’s Chanterelle Quiche</span>
+      <span class="card-detail">Cathy Gibbs</span>
+    </div>
+  </a>
   <a class="recipe-card" href="/recipes/apple-juice-spice-cake/natalie-koive-dillon/" data-categories="Baked Good Dessert">
     <img src="/images/apple-juice-spice-cake/natalie-koive-dillon/card.webp" alt="" loading="lazy" decoding="async">
     <div class="card-copy">
