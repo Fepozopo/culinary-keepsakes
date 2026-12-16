@@ -27,7 +27,7 @@ Browse recipes by the people and places they came from.
   </a>
   <a class="directory-card" href="/authors/melissa-navin/">
     <span class="card-title">Melissa Navin</span>
-    <span class="card-detail">1 recipe</span>
+    <span class="card-detail">2 recipes</span>
   </a>
   <a class="directory-card" href="/authors/natalie-koive-dillon/">
     <span class="card-title">Natalie Koive (Dillon)</span>
@@ -44,6 +44,10 @@ Browse recipes by the people and places they came from.
   <a class="directory-card" href="/authors/renee-duprey/">
     <span class="card-title">Renee DuPrey</span>
     <span class="card-detail">4 recipes</span>
+  </a>
+  <a class="directory-card" href="/authors/sarah-bol/">
+    <span class="card-title">Sarah Bol</span>
+    <span class="card-detail">1 recipe</span>
   </a>
   <a class="directory-card" href="/authors/sassenach-spirits/">
     <span class="card-title">Sassenach Spirits</span>

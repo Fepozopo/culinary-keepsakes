@@ -17,6 +17,20 @@
     <a href="/all-recipes/">View all recipes <span aria-hidden="true">&rarr;</span></a>
   </div>
   <div class="card-grid">
+  <a class="recipe-card" href="/recipes/seasoned_pretzels/melissa_navin/">
+    <img src="/images/seasoned_pretzels/melissa_navin/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Seasoned Pretzels</span>
+      <span class="card-detail">Melissa Navin</span>
+    </div>
+  </a>
+  <a class="recipe-card" href="/recipes/sourdough_discard_crackers/sarah_bol/">
+    <img src="/images/sourdough_discard_crackers/sarah_bol/card.webp" alt="" loading="lazy" decoding="async">
+    <div class="card-copy">
+      <span class="card-title">Sourdough Discard Crackers</span>
+      <span class="card-detail">Sarah Bol</span>
+    </div>
+  </a>
   <a class="recipe-card" href="/recipes/white-chocolate-mocha/peets-coffee/">
     <img src="/images/white-chocolate-mocha/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
     <div class="card-copy">
@@ -42,20 +56,6 @@
     <img src="/images/ginger-spritz-mocktail/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
     <div class="card-copy">
       <span class="card-title">Ginger Spritz Mocktail</span>
-      <span class="card-detail">Peet&#39;s Coffee</span>
-    </div>
-  </a>
-  <a class="recipe-card" href="/recipes/peppermint-mocha/peets-coffee/">
-    <img src="/images/peppermint-mocha/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
-    <div class="card-copy">
-      <span class="card-title">Peppermint Mocha</span>
-      <span class="card-detail">Peet&#39;s Coffee</span>
-    </div>
-  </a>
-  <a class="recipe-card" href="/recipes/the-bestie/peets-coffee/">
-    <img src="/images/the-bestie/peets-coffee/card.webp" alt="" loading="lazy" decoding="async">
-    <div class="card-copy">
-      <span class="card-title">The Bestie</span>
       <span class="card-detail">Peet&#39;s Coffee</span>
     </div>
   </a>

@@ -3,7 +3,7 @@ title: Ultra Espresso Martini
 author: Peet's Coffee
 date_added: 2026-11-27
 image: espresso-martini/peets-coffee/hero.webp
-categories: [Cocktail, Coffee, Holiday]
+categories: [Cocktail, Coffee]
 ---
 
 # Ultra Espresso Martini

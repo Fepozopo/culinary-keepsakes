@@ -3,7 +3,7 @@ title: Ultra Derby Mocktail
 author: Peet's Coffee
 date_added: 2026-11-27
 image: derby-mocktail/peets-coffee/hero.webp
-categories: [Non-Alcoholic Drink, Coffee, Holiday]
+categories: [Non-Alcoholic Drink, Coffee]
 ---
 
 # Ultra Derby Mocktail

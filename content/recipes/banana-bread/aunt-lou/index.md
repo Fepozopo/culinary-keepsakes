@@ -3,7 +3,7 @@ title: Banana Date Bread
 author: Aunt Lou
 date_added: 2026-11-20
 image: banana-bread/aunt-lou/hero.webp
-categories: [Baked Good]
+categories: [Baked Good, Bread]
 ---
 
 # Banana Date Bread

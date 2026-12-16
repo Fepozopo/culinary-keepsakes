@@ -3,7 +3,7 @@ title: Pumpkin Bread
 author: Jean Navin
 date_added: 2026-11-20
 image: pumpkin-bread/jean-navin/hero.webp
-categories: [Baked Good]
+categories: [Baked Good, Bread]
 ---
 
 # Pumpkin Bread

@@ -7,7 +7,11 @@ Browse the collection by what you feel like making.
 <div class="card-grid directory-grid">
   <a class="directory-card" href="/categories/baked-good/">
     <span class="card-title">Baked Good</span>
-    <span class="card-detail">13 recipes</span>
+    <span class="card-detail">15 recipes</span>
+  </a>
+  <a class="directory-card" href="/categories/bread/">
+    <span class="card-title">Bread</span>
+    <span class="card-detail">6 recipes</span>
   </a>
   <a class="directory-card" href="/categories/cocktail/">
     <span class="card-title">Cocktail</span>
@@ -31,7 +35,7 @@ Browse the collection by what you feel like making.
   </a>
   <a class="directory-card" href="/categories/holiday/">
     <span class="card-title">Holiday</span>
-    <span class="card-detail">14 recipes</span>
+    <span class="card-detail">7 recipes</span>
   </a>
   <a class="directory-card" href="/categories/main-dish/">
     <span class="card-title">Main Dish</span>
@@ -52,5 +56,9 @@ Browse the collection by what you feel like making.
   <a class="directory-card" href="/categories/side-dish/">
     <span class="card-title">Side Dish</span>
     <span class="card-detail">1 recipe</span>
+  </a>
+  <a class="directory-card" href="/categories/snack/">
+    <span class="card-title">Snack</span>
+    <span class="card-detail">3 recipes</span>
   </a>
 </div>

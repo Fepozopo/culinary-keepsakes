@@ -3,7 +3,7 @@ title: Ginger Spritz Mocktail
 author: Peet's Coffee
 date_added: 2026-11-27
 image: ginger-spritz-mocktail/peets-coffee/hero.webp
-categories: [Non-Alcoholic Drink, Holiday]
+categories: [Non-Alcoholic Drink]
 ---
 
 # Ginger Spritz Mocktail

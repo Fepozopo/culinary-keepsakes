@@ -3,7 +3,7 @@ title: Chewy Chocolate Cookies with Coffee Buttercream
 author: Peet's Coffee
 date_added: 2026-11-27
 image: chewy-chocolate-cookies-with-coffee-buttercream/peets-coffee/hero.webp
-categories: [Baked Good, Dessert, Coffee, Holiday]
+categories: [Baked Good, Dessert, Coffee]
 ---
 
 # Chewy Chocolate Cookies with Coffee Buttercream

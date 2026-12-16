@@ -3,7 +3,7 @@ title: Ultra Sparkling Tiger's Eye Mocktail
 author: Peet's Coffee
 date_added: 2026-11-27
 image: sparkling-tigers-eye-mocktail/peets-coffee/hero.webp
-categories: [Non-Alcoholic Drink, Coffee, Holiday]
+categories: [Non-Alcoholic Drink, Coffee]
 ---
 
 # Ultra Sparkling Tiger's Eye Mocktail

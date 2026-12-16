@@ -3,7 +3,7 @@ title: Zucchini Bread
 author: Jean Navin
 date_added: 2026-11-20
 image: zucchini-bread/jean-navin/hero.webp
-categories: [Baked Good]
+categories: [Baked Good, Bread]
 ---
 
 # Zucchini Bread

@@ -3,7 +3,7 @@ title: The Bestie
 author: Peet's Coffee
 date_added: 2026-11-27
 image: the-bestie/peets-coffee/hero.webp
-categories: [Non-Alcoholic Drink, Holiday]
+categories: [Non-Alcoholic Drink]
 ---
 
 # The Bestie

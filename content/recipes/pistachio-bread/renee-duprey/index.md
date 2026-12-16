@@ -3,7 +3,7 @@ title: Pistachio Bread
 author: Renee DuPrey
 date_added: 2025-04-10
 image: pistachio-bread/renee-duprey/hero.webp
-categories: [Baked Good]
+categories: [Baked Good, Bread]
 ---
 
 # Pistachio Bread

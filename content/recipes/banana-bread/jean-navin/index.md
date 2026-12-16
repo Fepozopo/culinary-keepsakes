@@ -3,7 +3,7 @@ title: Basic Banana Bread
 author: Jean Navin
 date_added: 2026-11-20
 image: banana-bread/jean-navin/hero.webp
-categories: [Baked Good]
+categories: [Baked Good, Bread]
 ---
 
 # Basic Banana Bread
