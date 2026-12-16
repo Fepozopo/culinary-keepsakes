@@ -15,17 +15,17 @@ total_time: About 1 hour
 
 ### Description
 
-A no-bake snack made with pretzel sticks, buttery popcorn oil, ranch dressing mix, and dill.
+A delicious snack made with pretzel sticks, buttery popcorn oil, ranch dressing mix, and dill.
 
 ### Ingredients
 
 - 3 (15-ounce) packages pretzel sticks
-- 1 bottle Orville Redenbacher's butter-flavored popcorn oil
+- 1 (16-ounce) bottle Orville Redenbacher's butter-flavored popcorn oil
 - 1 packet Hidden Valley Original Ranch dressing mix
 - 2 teaspoons dill
 
 ### Instructions
 
 1. Mix the popcorn oil, ranch dressing mix, and dill. Pour over the pretzel sticks and stir to coat.
-2. Stir every 10 minutes for 1 hour.
+2. Put in the oven and stir every 10 minutes for 1 hour.
 3. Store in airtight bags or containers. The pretzels freeze well.
