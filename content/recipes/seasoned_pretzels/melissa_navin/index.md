@@ -26,6 +26,7 @@ A delicious snack made with pretzel sticks, buttery popcorn oil, ranch dressing 
 
 ### Instructions
 
-1. Mix the popcorn oil, ranch dressing mix, and dill. Pour over the pretzel sticks and stir to coat.
-2. Put in the oven and stir every 10 minutes for 1 hour.
-3. Store in airtight bags or containers. The pretzels freeze well.
+1. Preheat the oven to 250°F.
+2. Mix the popcorn oil, ranch dressing mix, and dill. Pour over the pretzel sticks and stir to coat.
+3. Put in the oven and stir every 10 minutes for 1 hour.
+4. Store in airtight bags or containers. The pretzels freeze well.
